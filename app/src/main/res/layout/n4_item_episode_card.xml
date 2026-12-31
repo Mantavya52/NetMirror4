@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Watch Next episode: show poster, title, "S1 E5 · Name", date and service, Mark Seen. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/n4_screen_margin"
+    android:layout_marginEnd="@dimen/n4_screen_margin"
+    android:layout_marginBottom="@dimen/n4_episode_card_gap"
+    android:background="@drawable/n4_bg_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:padding="@dimen/n4_space_m">
+
+    <ImageView
+        android:id="@+id/n4_episode_card_poster"
+        android:layout_width="@dimen/n4_episode_card_thumb_width"
+        android:layout_height="@dimen/n4_episode_card_thumb_height"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:background="@drawable/n4_bg_showcase_poster"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop" />
+
+    <ImageButton
+        android:id="@+id/n4_episode_card_seen"
+        android:layout_width="@dimen/n4_episode_check_size"
+        android:layout_height="@dimen/n4_episode_check_size"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/n4_episode_mark_seen"
+        android:scaleType="fitCenter"
+        android:src="@drawable/n4_ic_circle_outline" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/n4_space_l"
+        android:layout_marginEnd="@dimen/n4_space_s"
+        android:layout_toStartOf="@id/n4_episode_card_seen"
+        android:layout_toEndOf="@id/n4_episode_card_poster"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/n4_episode_card_show"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:fontFamily="@font/n4_poppins_semibold"
+            android:maxLines="1"
+            android:textColor="@color/n4_text_primary"
+            android:textSize="@dimen/n4_text_episode_title"
+            tools:text="Rick and Morty" />
+
+        <TextView
+            android:id="@+id/n4_episode_card_episode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/n4_space_xxs"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/n4_text_soft"
+            android:textSize="@dimen/n4_text_episode_meta"
+            tools:text="S7 E3 · Air Force Wong" />
+
+        <TextView
+            android:id="@+id/n4_episode_card_date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/n4_space_xxs"
+            android:maxLines="1"
+            android:textColor="@color/n4_text_secondary"
+            android:textSize="@dimen/n4_text_episode_meta"
+            tools:text="Aired Oct 29, 2023" />
+
+        <TextView
+            android:id="@+id/n4_episode_card_service"
+            style="@style/Widget.NetMirror4.PosterServiceBadge"
+            android:layout_marginTop="@dimen/n4_space_xs"
+            tools:text="hulu" />
+    </LinearLayout>
+</RelativeLayout>

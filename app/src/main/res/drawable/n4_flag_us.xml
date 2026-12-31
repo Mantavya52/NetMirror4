@@ -1,0 +1,17 @@
+<!--
+    Simplified vector flag (placeholder).
+    Stars are drawn as 1-unit squares: at this size they render as dots either way,
+    and it keeps each path short (lint VectorPath).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="30dp"
+    android:viewportWidth="60"
+    android:viewportHeight="30">
+    <path android:fillColor="#FFFFFF" android:pathData="M0,0h60v30h-60z" />
+    <path android:fillColor="#B22234" android:pathData="M0,0h60v2.308h-60z M0,4.615h60v2.308h-60z M0,9.231h60v2.308h-60z M0,13.846h60v2.308h-60z M0,18.462h60v2.308h-60z M0,23.077h60v2.308h-60z M0,27.692h60v2.308h-60z" />
+    <path android:fillColor="#3C3B6E" android:pathData="M0,0h24v16.154h-24z" />
+    <!-- 9 rows of stars, alternating 6 and 5 per row. -->
+    <path android:fillColor="#FFFFFF" android:pathData="M1.5,0.4h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z M3.5,2.19h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z M1.5,3.98h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z M3.5,5.77h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z M1.5,7.56h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M3.5,9.35h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z M1.5,11.14h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z M3.5,12.93h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z M1.5,14.72h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z m4,0h1v1h-1z" />
+</vector>

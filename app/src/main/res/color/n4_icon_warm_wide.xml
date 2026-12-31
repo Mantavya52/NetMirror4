@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- n4_icon_warm for the large promo artwork. -->
+<gradient xmlns:android="http://schemas.android.com/apk/res/android"
+    android:endX="160"
+    android:endY="125"
+    android:startX="10"
+    android:startY="5"
+    android:type="linear">
+    <item android:color="#FFE11A" android:offset="0" />
+    <item android:color="#FF8A0F" android:offset="0.5" />
+    <item android:color="#FF2E8F" android:offset="1" />
+</gradient>

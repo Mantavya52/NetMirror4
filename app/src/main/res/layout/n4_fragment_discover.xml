@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Discover tab: search bar pinned on top, everything else scrolls underneath it. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:id="@+id/n4_discover_search_bar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_search_bar_height"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="@dimen/n4_search_bar_margin_horizontal"
+        android:layout_marginTop="@dimen/n4_search_bar_margin_top"
+        android:layout_marginEnd="@dimen/n4_search_bar_margin_horizontal"
+        android:background="@drawable/n4_bg_button_secondary"
+        android:clickable="true"
+        android:contentDescription="@string/n4_discover_search_hint"
+        android:focusable="true">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:drawablePadding="@dimen/n4_search_bar_icon_gap"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:importantForAccessibility="no"
+            android:maxLines="1"
+            android:text="@string/n4_discover_search_hint"
+            android:textAppearance="@style/TextAppearance.NetMirror4.SearchBar"
+            app:drawableStartCompat="@drawable/n4_ic_search_bold" />
+    </FrameLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/n4_discover_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/n4_discover_search_bar"
+        android:layout_marginTop="@dimen/n4_search_bar_margin_bottom"
+        android:clipToPadding="false"
+        android:overScrollMode="never" />
+</RelativeLayout>

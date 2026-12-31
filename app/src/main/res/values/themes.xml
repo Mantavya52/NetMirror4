@@ -1,0 +1,36 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- NetMirror4 is dark-only, so day and night share the same theme. -->
+    <style name="Base.Theme.NetMirror4" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/n4_accent</item>
+        <item name="colorOnPrimary">@color/n4_text_on_accent</item>
+        <item name="colorSecondary">@color/n4_accent_orange</item>
+        <item name="colorSurface">@color/n4_background</item>
+        <item name="colorOnSurface">@color/n4_text_primary</item>
+        <!-- Dialogs and popup menus -->
+        <item name="colorSurfaceContainer">@color/n4_panel</item>
+        <item name="colorSurfaceContainerHigh">@color/n4_panel</item>
+        <item name="android:colorBackground">@color/n4_background</item>
+        <item name="android:windowBackground">@color/n4_background</item>
+
+        <!-- Transparent system bars: content draws edge-to-edge, insets are applied in N4BaseActivity. -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+
+        <!-- App-wide font -->
+        <item name="android:fontFamily">@font/n4_poppins</item>
+        <item name="fontFamily">@font/n4_poppins</item>
+        <item name="android:textColorPrimary">@color/n4_text_primary</item>
+        <item name="android:textColorSecondary">@color/n4_text_secondary</item>
+    </style>
+
+    <style name="Theme.NetMirror4" parent="Base.Theme.NetMirror4" />
+
+    <!-- Splash: the brand background shows from the first frame. -->
+    <style name="Base.Theme.NetMirror4.Splash" parent="Theme.NetMirror4">
+        <item name="android:windowBackground">@drawable/n4_bg_splash</item>
+    </style>
+
+    <style name="Theme.NetMirror4.Splash" parent="Base.Theme.NetMirror4.Splash" />
+</resources>

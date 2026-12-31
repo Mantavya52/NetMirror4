@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Browse setting: title and switch on one line, grey text below, divider under the row.
+     The text sits below the title (not the switch), so a title on two lines never overlaps it.
+     The row is included several times, so the switches share one id: saveEnabled is off, or
+     Android would restore the last switch's state into all of them. N4UserPreferences keeps it. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/n4_setting_switch"
+        style="@style/Widget.NetMirror4.Switch"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="@dimen/n4_settings_row_padding_top"
+        android:layout_marginEnd="@dimen/n4_space_xs"
+        android:saveEnabled="false" />
+
+    <TextView
+        android:id="@+id/n4_setting_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="@dimen/n4_settings_row_padding_top"
+        android:layout_marginEnd="@dimen/n4_space_m"
+        android:layout_toStartOf="@id/n4_setting_switch"
+        android:includeFontPadding="false"
+        android:textAppearance="@style/TextAppearance.NetMirror4.SettingTitle"
+        tools:text="Make Watch Next Home" />
+
+    <TextView
+        android:id="@+id/n4_setting_body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/n4_setting_title"
+        android:layout_marginTop="@dimen/n4_settings_row_text_gap"
+        android:layout_marginEnd="@dimen/n4_settings_body_margin_end"
+        android:includeFontPadding="false"
+        android:lineSpacingMultiplier="1.0"
+        android:textAppearance="@style/TextAppearance.NetMirror4.SettingRowBody"
+        tools:text="When this is on, opening the app will bring you to your watch next tab instead of the discover tab" />
+
+    <View
+        style="@style/Widget.NetMirror4.Divider"
+        android:layout_below="@id/n4_setting_body"
+        android:layout_marginTop="@dimen/n4_settings_row_padding_bottom" />
+</RelativeLayout>

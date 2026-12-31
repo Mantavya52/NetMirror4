@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Settings tab: Your Services, Notification Settings, Browse Settings, Account (stored on this
+    phone only) and More, with the data credits at the bottom.
+-->
+<!-- The row layouts are included several times; rows are looked up inside each include. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:ignore="DuplicateIncludedIds">
+
+    <include
+        android:id="@+id/n4_settings_toolbar"
+        layout="@layout/n4_layout_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_toolbar_height" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/n4_screen_margin"
+            android:paddingBottom="@dimen/n4_list_bottom_space">
+
+            <!-- Your Services -->
+            <TextView
+                style="@style/Widget.NetMirror4.SettingsHeading"
+                android:layout_marginTop="@dimen/n4_space_xs"
+                android:text="@string/n4_settings_your_services" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/n4_settings_body_margin_top"
+                android:text="@string/n4_settings_services_body"
+                android:textColor="@color/n4_text_primary"
+                android:textSize="@dimen/n4_text_settings_body" />
+
+            <HorizontalScrollView
+                android:id="@+id/n4_settings_chips_scroll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/n4_space_m"
+                android:overScrollMode="never"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/n4_settings_chips"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:divider="@drawable/n4_divider_services_chip"
+                    android:orientation="horizontal"
+                    android:showDividers="middle" />
+            </HorizontalScrollView>
+
+            <TextView
+                android:id="@+id/n4_settings_edit_services"
+                style="@style/Widget.NetMirror4.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_marginTop="@dimen/n4_settings_section_inner_gap"
+                android:text="@string/n4_settings_edit_services"
+                android:textSize="@dimen/n4_text_settings_button" />
+
+            <!-- Notification Settings -->
+            <TextView
+                style="@style/Widget.NetMirror4.SettingsHeading"
+                android:text="@string/n4_settings_notifications" />
+
+            <include
+                android:id="@+id/n4_settings_notify_to_see"
+                layout="@layout/n4_item_setting_dropdown" />
+
+            <include
+                android:id="@+id/n4_settings_notify_episode"
+                layout="@layout/n4_item_setting_dropdown" />
+
+            <TextView
+                android:id="@+id/n4_settings_notifications_blocked"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:paddingVertical="@dimen/n4_space_s"
+                android:text="@string/n4_settings_notifications_blocked"
+                android:textColor="@color/n4_accent"
+                android:textSize="@dimen/n4_text_settings_body"
+                android:visibility="gone" />
+
+            <!-- Browse Settings -->
+            <TextView
+                style="@style/Widget.NetMirror4.SettingsHeading"
+                android:text="@string/n4_settings_browse" />
+
+            <include
+                android:id="@+id/n4_settings_watch_next_home"
+                layout="@layout/n4_item_setting_switch" />
+
+            <include
+                android:id="@+id/n4_settings_show_library"
+                layout="@layout/n4_item_setting_switch" />
+
+            <include
+                android:id="@+id/n4_settings_only_services"
+                layout="@layout/n4_item_setting_switch" />
+
+            <!-- Account (kept on this phone) -->
+            <TextView
+                style="@style/Widget.NetMirror4.SettingsHeading"
+                android:text="@string/n4_settings_account" />
+
+            <View
+                style="@style/Widget.NetMirror4.Divider"
+                android:layout_marginTop="@dimen/n4_space_m" />
+
+            <include
+                android:id="@+id/n4_settings_name"
+                layout="@layout/n4_item_account_row" />
+
+            <include
+                android:id="@+id/n4_settings_email"
+                layout="@layout/n4_item_account_row" />
+
+            <include
+                android:id="@+id/n4_settings_country"
+                layout="@layout/n4_item_account_row" />
+
+            <include
+                android:id="@+id/n4_settings_language"
+                layout="@layout/n4_item_account_row" />
+
+            <!-- More -->
+            <TextView
+                style="@style/Widget.NetMirror4.SettingsHeading"
+                android:text="@string/n4_settings_more" />
+
+            <TextView
+                android:id="@+id/n4_settings_share"
+                style="@style/Widget.NetMirror4.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_marginTop="@dimen/n4_space_m"
+                android:text="@string/n4_settings_share_app"
+                android:textSize="@dimen/n4_text_settings_button" />
+
+            <TextView
+                android:id="@+id/n4_settings_rate"
+                style="@style/Widget.NetMirror4.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_marginTop="@dimen/n4_space_l"
+                android:text="@string/n4_settings_rate_us"
+                android:textSize="@dimen/n4_text_settings_button" />
+
+            <TextView
+                android:id="@+id/n4_settings_privacy"
+                style="@style/Widget.NetMirror4.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_marginTop="@dimen/n4_space_l"
+                android:text="@string/n4_settings_privacy_policy"
+                android:textSize="@dimen/n4_text_settings_button" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/n4_settings_section_gap"
+                android:gravity="center"
+                android:lineSpacingMultiplier="1.0"
+                android:text="@string/n4_settings_version"
+                android:textColor="@color/n4_text_secondary"
+                android:textSize="@dimen/n4_text_footer" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

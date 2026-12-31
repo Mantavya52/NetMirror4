@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Roulette: Filters (type, score, year) on top, the neon wheel in the middle and the magenta
+    "Spin" button at the bottom. The pick replaces the wheel with its poster card.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/n4_roulette_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/n4_roulette_toolbar"
+        layout="@layout/n4_layout_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_toolbar_height" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/n4_roulette_filters"
+                style="@style/Widget.NetMirror4.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                android:text="@string/n4_browse_filters" />
+
+            <include
+                android:id="@+id/n4_roulette_filter_panel"
+                layout="@layout/n4_layout_filter_panel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/n4_screen_margin" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:minHeight="@dimen/n4_roulette_result_poster_height"
+                android:paddingVertical="@dimen/n4_space_l">
+
+                <ImageView
+                    android:id="@+id/n4_roulette_wheel"
+                    android:layout_width="@dimen/n4_roulette_wheel_size"
+                    android:layout_height="@dimen/n4_roulette_wheel_size"
+                    android:layout_centerInParent="true"
+                    android:contentDescription="@string/n4_cd_roulette_wheel"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/n4_ic_promo_roulette" />
+
+                <LinearLayout
+                    android:id="@+id/n4_roulette_result"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="@dimen/n4_screen_margin"
+                    android:visibility="gone"
+                    tools:visibility="visible">
+
+                    <ImageView
+                        android:id="@+id/n4_roulette_poster"
+                        android:layout_width="@dimen/n4_roulette_result_poster_width"
+                        android:layout_height="@dimen/n4_roulette_result_poster_height"
+                        android:background="@drawable/n4_bg_showcase_poster"
+                        android:importantForAccessibility="no"
+                        android:scaleType="centerCrop" />
+
+                    <TextView
+                        android:id="@+id/n4_roulette_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/n4_space_l"
+                        android:fontFamily="@font/n4_poppins_semibold"
+                        android:gravity="center"
+                        android:maxLines="2"
+                        android:textColor="@color/n4_text_primary"
+                        android:textSize="@dimen/n4_text_roulette_title"
+                        tools:text="The Holdovers" />
+
+                    <TextView
+                        android:id="@+id/n4_roulette_meta"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/n4_space_xs"
+                        android:textAppearance="@style/TextAppearance.NetMirror4.DetailsInfo"
+                        tools:text="2023 · 89/100" />
+
+                    <TextView
+                        android:id="@+id/n4_roulette_view"
+                        style="@style/Widget.NetMirror4.Button.Secondary"
+                        android:layout_width="wrap_content"
+                        android:layout_marginTop="@dimen/n4_space_l"
+                        android:minWidth="@dimen/n4_intro_button_width"
+                        android:text="@string/n4_roulette_view" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/n4_roulette_message"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/n4_roulette_wheel"
+                    android:layout_marginHorizontal="@dimen/n4_empty_text_margin_horizontal"
+                    android:layout_marginTop="@dimen/n4_space_l"
+                    android:gravity="center"
+                    android:textAppearance="@style/TextAppearance.NetMirror4.Empty"
+                    android:visibility="gone" />
+            </RelativeLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <TextView
+        android:id="@+id/n4_roulette_spin"
+        style="@style/Widget.NetMirror4.Button.Primary"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="@dimen/n4_roulette_spin_margin_horizontal"
+        android:layout_marginBottom="@dimen/n4_roulette_spin_margin_bottom"
+        android:text="@string/n4_roulette_spin" />
+
+    <include
+        android:id="@+id/n4_roulette_bottom_nav"
+        layout="@layout/n4_layout_bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

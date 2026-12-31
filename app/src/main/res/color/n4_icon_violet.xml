@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Second icon colour: the violet of the logo clapperboard and film reel (24 x 24 icons). -->
+<gradient xmlns:android="http://schemas.android.com/apk/res/android"
+    android:endX="21"
+    android:endY="22"
+    android:startX="3"
+    android:startY="2"
+    android:type="linear">
+    <item android:color="#D9A6FF" android:offset="0" />
+    <item android:color="#A45CFF" android:offset="0.5" />
+    <item android:color="#7A35F0" android:offset="1" />
+</gradient>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- List footer: loading spinner, an empty-list message, or an error with Retry. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="@dimen/n4_status_padding">
+
+    <ProgressBar
+        android:id="@+id/n4_status_progress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminateTint="@color/n4_accent" />
+
+    <TextView
+        android:id="@+id/n4_status_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:lineSpacingMultiplier="1.0"
+        android:textAppearance="@style/TextAppearance.NetMirror4.Empty"
+        tools:text="No results! Adjust your filter settings." />
+
+    <TextView
+        android:id="@+id/n4_status_retry"
+        style="@style/Widget.NetMirror4.Button.Secondary"
+        android:layout_width="wrap_content"
+        android:layout_marginTop="@dimen/n4_space_l"
+        android:minWidth="@dimen/n4_intro_button_width"
+        android:text="@string/n4_action_retry" />
+</LinearLayout>

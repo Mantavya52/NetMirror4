@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One season's episodes with a seen check on each, and "Mark Season Seen" on top. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/n4_episodes_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <include
+        android:id="@+id/n4_episodes_toolbar"
+        layout="@layout/n4_layout_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_toolbar_height"
+        android:layout_alignParentTop="true" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/n4_episodes_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/n4_episodes_toolbar"
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/n4_list_bottom_space" />
+</RelativeLayout>

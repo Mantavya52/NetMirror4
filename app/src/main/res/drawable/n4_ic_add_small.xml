@@ -1,0 +1,13 @@
+<!-- Plus sized for inline text ("+ Add All"). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="15dp"
+    android:height="15dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M12,3V21M3,12H21"
+        android:strokeWidth="4.4"
+        android:strokeColor="@color/n4_icon_warm"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

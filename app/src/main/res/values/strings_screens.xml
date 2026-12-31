@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Text for the screens after Discover. -->
+<resources>
+    <!-- Common -->
+    <string name="n4_action_back">Back</string>
+    <string name="n4_action_retry">Retry</string>
+    <string name="n4_action_save">Save</string>
+    <string name="n4_action_cancel">Cancel</string>
+    <string name="n4_action_clear">Clear</string>
+    <string name="n4_action_set">Set</string>
+    <string name="n4_error_load">Couldn\'t load this. Check your connection and try again.</string>
+    <string name="n4_empty_filters">No results! Adjust your filter settings.</string>
+    <string name="n4_cd_search_party">Search Party</string>
+    <string name="n4_cd_remove_player">Remove %1$s</string>
+
+    <!-- Browse lists -->
+    <string name="n4_browse_title_movies">All Movies</string>
+    <string name="n4_browse_title_tv">All TV</string>
+    <string name="n4_browse_title_recent">Added in Past 45 Days</string>
+    <string name="n4_browse_genres">Genres</string>
+    <string name="n4_browse_sort">Sort</string>
+    <string name="n4_browse_filters">Filters</string>
+
+    <string name="n4_sort_title">Sort By</string>
+    <string name="n4_sort_default">Default</string>
+    <string name="n4_sort_most_popular">Most Popular</string>
+    <string name="n4_sort_newest">Newest to Oldest</string>
+    <string name="n4_sort_alphabetical">Alphabetical A to Z</string>
+    <string name="n4_sort_best_score">Best TMDB Rating</string>
+
+    <string name="n4_filter_title">Filters</string>
+    <string name="n4_filter_score">TMDB Rating</string>
+    <string name="n4_filter_year">Release Year</string>
+    <string name="n4_filter_range" translatable="false">%1$d – %2$d</string>
+    <string name="n4_filter_rating_range" translatable="false">%1$s – %2$s</string>
+    <string name="n4_filter_type_all">Movies &amp; TV</string>
+    <string name="n4_filter_type_movies">Movies</string>
+    <string name="n4_filter_type_tv">TV</string>
+
+    <!-- Poster "more" menu -->
+    <string name="n4_menu_add_to_see">Add to To See</string>
+    <string name="n4_menu_remove_to_see">Remove from To See</string>
+    <string name="n4_menu_track">Track Show</string>
+    <string name="n4_menu_untrack">Stop Tracking</string>
+    <string name="n4_menu_mark_seen">Mark as Seen</string>
+    <string name="n4_menu_mark_unseen">Mark as Not Seen</string>
+
+    <!-- Title details -->
+    <string name="n4_details_share">Share</string>
+    <string name="n4_details_to_see">To See</string>
+    <string name="n4_details_track">Track</string>
+    <string name="n4_details_tracking">Tracking</string>
+    <string name="n4_details_seen">Seen It</string>
+    <string name="n4_details_rate">Rate It</string>
+    <string name="n4_details_rated">Rated %1$d★</string>
+    <string name="n4_details_trailer">Trailer</string>
+    <string name="n4_rating_meta" translatable="false">TMDB %1$s</string>
+    <string name="n4_details_runtime_hm">%1$dhr%2$dm</string>
+    <string name="n4_details_runtime_h">%1$dhr</string>
+    <string name="n4_details_runtime_m">%1$dm</string>
+    <plurals name="n4_details_seasons">
+        <item quantity="one">%d Season</item>
+        <item quantity="other">%d Seasons</item>
+    </plurals>
+    <string name="n4_details_play_on">Play On %1$s</string>
+    <plurals name="n4_details_all_options">
+        <item quantity="one">All %1$d Watch Option</item>
+        <item quantity="other">All %1$d Watch Options</item>
+    </plurals>
+    <string name="n4_details_not_streaming">Not available to stream in %1$s yet.</string>
+    <string name="n4_details_all_options_title">All Options to Play</string>
+    <string name="n4_streaming_credit">Streaming data from JustWatch</string>
+    <string name="n4_offer_subscription">Subscription</string>
+    <string name="n4_offer_free">Free</string>
+    <string name="n4_offer_rent">Rent</string>
+    <string name="n4_offer_buy">Buy</string>
+    <string name="n4_offer_rent_buy">Rent/Buy</string>
+    <string name="n4_offer_multiple">Multiple</string>
+    <string name="n4_details_seasons_title">Seasons</string>
+    <string name="n4_details_season_name">Season %1$d</string>
+    <plurals name="n4_details_season_meta">
+        <item quantity="one">%1$d episode · %2$d seen</item>
+        <item quantity="other">%1$d episodes · %2$d seen</item>
+    </plurals>
+    <string name="n4_details_related">Related Collections</string>
+    <string name="n4_details_people_watched">People Also Watched</string>
+    <string name="n4_details_more_movies">More %1$s Movies</string>
+    <string name="n4_details_more_shows">More %1$s Shows</string>
+    <string name="n4_details_cast_crew">Cast Crew</string>
+    <string name="n4_details_feedback_prompt">Found a problem with any of the data above?</string>
+    <string name="n4_details_no_trailer">No trailer available for this title.</string>
+    <string name="n4_details_cant_open">Couldn\'t open %1$s.</string>
+    <string name="n4_trailer_error">This trailer can\'t play here.</string>
+    <string name="n4_trailer_open_youtube">Open in YouTube</string>
+    <string name="n4_share_chooser">Share</string>
+    <string name="n4_share_text" translatable="false">%1$s\n%2$s</string>
+    <string name="n4_rate_title">Rate %1$s</string>
+
+    <!-- Episodes -->
+    <string name="n4_episodes_mark_all">Mark Season Seen</string>
+    <string name="n4_episodes_unmark_all">Mark Season Not Seen</string>
+    <string name="n4_episode_code" translatable="false">S%1$d E%2$d</string>
+    <string name="n4_episode_title" translatable="false">%1$d. %2$s</string>
+    <string name="n4_episode_title_untitled">Episode %1$d</string>
+    <string name="n4_episode_airs">Airs %1$s</string>
+    <string name="n4_episode_airs_today">Airs today</string>
+    <string name="n4_episode_aired">Aired %1$s</string>
+    <string name="n4_episode_mark_seen">Mark Seen</string>
+    <string name="n4_cd_episode_seen">Seen. Tap to mark not seen.</string>
+    <string name="n4_cd_episode_not_seen">Not seen. Tap to mark seen.</string>
+
+    <!-- Person page -->
+    <string name="n4_person_known_for">Known For</string>
+    <string name="n4_person_movies">Movies</string>
+    <string name="n4_person_shows">TV Shows</string>
+    <string name="n4_person_born">Born %1$s</string>
+    <string name="n4_person_born_in">Born %1$s in %2$s</string>
+    <string name="n4_person_died">Died %1$s</string>
+    <string name="n4_person_read_more">Read more</string>
+    <string name="n4_person_read_less">Read less</string>
+
+    <!-- Search -->
+    <string name="n4_search_hint">Search</string>
+    <string name="n4_search_tab_titles">TV &amp; Movies</string>
+    <string name="n4_search_tab_people">Cast &amp; Crew</string>
+    <string name="n4_search_intro_titles">Search for a title to see\nwhere it\'s streaming and more!</string>
+    <string name="n4_search_intro_people">Search for a person to see all the\nshows and movies they\'re in.</string>
+    <string name="n4_search_no_results">No results for \"%1$s\".</string>
+
+    <!-- Watch Next -->
+    <string name="n4_watch_next_tab_tv">TV</string>
+    <string name="n4_watch_next_tab_movies">Movies</string>
+    <string name="n4_watch_next_all_tracked">All Tracked TV</string>
+    <string name="n4_watch_next_your_episodes">Your Episodes</string>
+    <string name="n4_watch_next_continue">Continue Watching</string>
+    <string name="n4_watch_next_coming_soon">Coming Soon</string>
+    <string name="n4_watch_next_empty_tv">Track shows you haven\'t seen every episode of and your episodes to see will show up here!</string>
+    <string name="n4_watch_next_empty_soon">Upcoming episodes of the shows you track will show up here.</string>
+    <string name="n4_watch_next_your_movies">Your Movies</string>
+    <string name="n4_watch_next_to_see">To See</string>
+    <string name="n4_watch_next_seen">Seen It</string>
+    <string name="n4_watch_next_empty_to_see">Mark movies To See and they will show up here!</string>
+    <string name="n4_watch_next_empty_seen">Movies you mark Seen It will show up here.</string>
+
+    <!-- Settings -->
+    <string name="n4_settings_your_services">Your Services</string>
+    <string name="n4_settings_services_body">Movies &amp; TV filters all movies and TV shows based on the selection below:</string>
+    <string name="n4_settings_edit_services">Edit Services</string>
+    <string name="n4_settings_notifications">Notification Settings</string>
+    <string name="n4_settings_notify_to_see">To See Movie Available</string>
+    <string name="n4_settings_notify_to_see_body">Get an alert when a movie you marked To See is added to a service you have.</string>
+    <string name="n4_settings_notify_episode">New Episode</string>
+    <string name="n4_settings_notify_episode_body">Get an alert when a new episode of a show you\'re tracking is available to stream</string>
+    <string name="n4_notify_push">Push</string>
+    <string name="n4_notify_none">None</string>
+    <string name="n4_notify_option_push">Push Notifications Only</string>
+    <string name="n4_notify_option_none">No Notifications</string>
+    <string name="n4_notify_dialog_to_see">To-See Movie Available Notifications</string>
+    <string name="n4_notify_dialog_episode">New Episode Notifications</string>
+    <string name="n4_settings_notifications_blocked">Notifications are off for this app in your phone\'s settings.</string>
+    <string name="n4_settings_browse">Browse Settings</string>
+    <string name="n4_settings_watch_next_home">Make Watch Next Home</string>
+    <string name="n4_settings_watch_next_home_body">When this is on, opening the app will bring you to your watch next tab instead of the discover tab</string>
+    <string name="n4_settings_show_library">Show Seen, Tracked, To See in browse</string>
+    <string name="n4_settings_show_library_body">When this is on, Movies &amp; TV will no longer hide seen and to-see movies or tracked TV shows from browse page on discover</string>
+    <string name="n4_settings_only_services">Only Show Episodes on Services</string>
+    <string name="n4_settings_only_services_body">On the watch next tab, only show episodes to watch available on your services (i.e. available for free to you.) Turn this off to show all content.</string>
+    <string name="n4_settings_account">Account</string>
+    <string name="n4_settings_full_name">Full Name</string>
+    <string name="n4_settings_email">Email</string>
+    <string name="n4_settings_country">Country</string>
+    <string name="n4_settings_not_set">Add</string>
+    <string name="n4_settings_invalid_email">Enter a valid email address.</string>
+    <string name="n4_settings_more">More</string>
+    <string name="n4_settings_send_feedback">Send Feedback</string>
+    <string name="n4_settings_share_app">Share with Friends</string>
+    <string name="n4_settings_share_failed">Couldn\'t share the app</string>
+    <string name="n4_settings_rate_us">Rate Us</string>
+    <string name="n4_settings_rate_failed">Please check your internet connection</string>
+    <string name="n4_settings_privacy_policy">Privacy Policy</string>
+    <string name="n4_settings_privacy_soon">Privacy Policy coming soon</string>
+    <string name="n4_settings_version">Version 1.0</string>
+
+    <!-- Send Feedback -->
+    <string name="n4_feedback_title">Send Feedback</string>
+    <string name="n4_feedback_full_name">Full Name</string>
+    <string name="n4_feedback_email">Email Address</string>
+    <string name="n4_feedback_body">Your Feedback</string>
+    <string name="n4_feedback_incomplete">Please fill out all above fields.</string>
+    <string name="n4_feedback_invalid_email">Please enter a valid email address.</string>
+    <string name="n4_feedback_submit">Submit</string>
+    <string name="n4_feedback_sent">Thanks! Your feedback was submitted.</string>
+
+    <!-- Roulette -->
+    <string name="n4_roulette_title">Roulette</string>
+    <string name="n4_roulette_spin">Spin</string>
+    <string name="n4_roulette_spin_again">Spin Again</string>
+    <string name="n4_roulette_view">View Details</string>
+    <string name="n4_roulette_none">Nothing matches these filters. Try widening them.</string>
+    <string name="n4_cd_roulette_wheel">Roulette wheel</string>
+
+    <!-- Search Party -->
+    <string name="n4_party_title">Search Party</string>
+    <string name="n4_party_invite">Invite Friends</string>
+    <string name="n4_party_settings">Settings</string>
+    <string name="n4_party_sort_filter">Sort &amp; Filter</string>
+    <string name="n4_party_tab_swipe">Swipe</string>
+    <string name="n4_party_tab_matches">Matches (%1$d)</string>
+    <string name="n4_party_intro">Swipe right or 👍 for things you\'d watch. Swipe left or 👎 for things you won\'t watch.</string>
+    <string name="n4_party_intro_bold">We\'ll alert you when there\'s a match!</string>
+    <string name="n4_party_start">👍 Start Swiping</string>
+    <string name="n4_party_now_swiping">%1$s is swiping</string>
+    <string name="n4_party_progress" translatable="false">%1$d / %2$d</string>
+    <string name="n4_party_pass_title">Pass the phone to %1$s</string>
+    <string name="n4_party_pass_body">It\'s %1$s\'s turn to swipe through the same titles.</string>
+    <string name="n4_party_done_title">Everyone\'s done!</string>
+    <string name="n4_party_done_body">See which titles everyone wants to watch.</string>
+    <string name="n4_party_see_matches">See Matches</string>
+    <string name="n4_party_no_matches">No matches yet. Matches show up once everyone has swiped.</string>
+    <string name="n4_party_no_matches_done">No title got a 👍 from everyone. Try a new round!</string>
+    <string name="n4_party_new_round">New Round</string>
+    <string name="n4_party_players_title">Who\'s watching?</string>
+    <string name="n4_party_player_hint">Friend\'s name</string>
+    <string name="n4_party_add_player">Add player</string>
+    <string name="n4_party_you">You</string>
+    <string name="n4_party_match_toast">It\'s a match: %1$s!</string>
+    <string name="n4_party_deck_empty">No titles match these settings. Try changing Sort &amp; Filter.</string>
+    <string name="n4_cd_like">Would watch</string>
+    <string name="n4_cd_dislike">Won\'t watch</string>
+    <string name="n4_party_like" translatable="false">👍</string>
+    <string name="n4_party_dislike" translatable="false">👎</string>
+
+    <!-- Notifications -->
+    <string name="n4_notification_channel_updates">Episodes &amp; availability</string>
+    <string name="n4_notification_channel_updates_body">New episodes of shows you track and To See movies arriving on your services.</string>
+    <string name="n4_notification_new_episode_title">New episode of %1$s</string>
+    <string name="n4_notification_new_episode_text">Season %1$d, episode %2$d is out now.</string>
+    <string name="n4_notification_available_title">To See movie available</string>
+    <string name="n4_notification_available_text">%1$s is now on one of your services.</string>
+</resources>

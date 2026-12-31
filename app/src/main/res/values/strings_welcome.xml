@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texts of the onboarding screens. Only the language is saved, so no text promises otherwise. -->
+<resources>
+    <string name="n4_welcome_continue">Continue</string>
+    <string name="n4_welcome_get_started">Get Started</string>
+    <plurals name="n4_welcome_pick_more">
+        <item quantity="one">Pick %1$d to continue</item>
+        <item quantity="other">Pick %1$d to continue</item>
+    </plurals>
+
+    <string name="n4_welcome_language_title">Choose Your Language</string>
+    <string name="n4_welcome_language_body">All menus, buttons and labels will appear in this language.</string>
+
+    <string name="n4_welcome_kinds_title">What kind of movies do you love?</string>
+    <string name="n4_welcome_kinds_body">Tap all the ones you like.</string>
+    <string name="n4_welcome_kinds_1">Superheroes</string>
+    <string name="n4_welcome_kinds_2">True stories</string>
+    <string name="n4_welcome_kinds_3">Space adventures</string>
+    <string name="n4_welcome_kinds_4">Love stories</string>
+    <string name="n4_welcome_kinds_5">Heists and cops</string>
+    <string name="n4_welcome_kinds_6">Fairy tales</string>
+    <string-array name="n4_welcome_kinds" translatable="false">
+        <item>@string/n4_welcome_kinds_1</item>
+        <item>@string/n4_welcome_kinds_2</item>
+        <item>@string/n4_welcome_kinds_3</item>
+        <item>@string/n4_welcome_kinds_4</item>
+        <item>@string/n4_welcome_kinds_5</item>
+        <item>@string/n4_welcome_kinds_6</item>
+    </string-array>
+
+    <string name="n4_welcome_era_title">Pick your movie era</string>
+    <string name="n4_welcome_era_body">Which years have the best movies?</string>
+    <string name="n4_welcome_eras_1" translatable="false">2020+</string>
+    <string name="n4_welcome_eras_2" translatable="false">2010–2019</string>
+    <string name="n4_welcome_eras_3" translatable="false">2000–2009</string>
+    <string name="n4_welcome_eras_4" translatable="false">1980–1999</string>
+    <string name="n4_welcome_eras_5">Old classics</string>
+    <string-array name="n4_welcome_eras" translatable="false">
+        <item>@string/n4_welcome_eras_1</item>
+        <item>@string/n4_welcome_eras_2</item>
+        <item>@string/n4_welcome_eras_3</item>
+        <item>@string/n4_welcome_eras_4</item>
+        <item>@string/n4_welcome_eras_5</item>
+    </string-array>
+
+    <string name="n4_welcome_mood_title">What should a good movie do?</string>
+    <string name="n4_welcome_mood_body">Pick your favorite feeling.</string>
+    <string name="n4_welcome_moods_1">Make me laugh</string>
+    <string name="n4_welcome_moods_2">Scare me</string>
+    <string name="n4_welcome_moods_3">Make me cry</string>
+    <string name="n4_welcome_moods_4">Amaze me</string>
+    <string-array name="n4_welcome_moods" translatable="false">
+        <item>@string/n4_welcome_moods_1</item>
+        <item>@string/n4_welcome_moods_2</item>
+        <item>@string/n4_welcome_moods_3</item>
+        <item>@string/n4_welcome_moods_4</item>
+    </string-array>
+
+    <string name="n4_welcome_type_title">What do you watch most?</string>
+    <string name="n4_welcome_type_body">Pick one. You can explore everything either way.</string>
+    <string name="n4_welcome_types_1">Movies</string>
+    <string name="n4_welcome_types_2">TV shows</string>
+    <string name="n4_welcome_types_3">Both equally</string>
+    <string-array name="n4_welcome_types" translatable="false">
+        <item>@string/n4_welcome_types_1</item>
+        <item>@string/n4_welcome_types_2</item>
+        <item>@string/n4_welcome_types_3</item>
+    </string-array>
+    <string name="n4_welcome_types_about_1">Feature films and big-screen stories</string>
+    <string name="n4_welcome_types_about_2">Shows you can binge episode by episode</string>
+    <string name="n4_welcome_types_about_3">A mix of movies and TV shows</string>
+    <string-array name="n4_welcome_types_about" translatable="false">
+        <item>@string/n4_welcome_types_about_1</item>
+        <item>@string/n4_welcome_types_about_2</item>
+        <item>@string/n4_welcome_types_about_3</item>
+    </string-array>
+
+    <string name="n4_welcome_genres_title">What do you enjoy watching?</string>
+    <string name="n4_welcome_genres_body">Pick at least 2 genres.</string>
+    <string-array name="n4_welcome_genres" translatable="false">
+        <item>@string/n4_genre_action</item>
+        <item>@string/n4_genre_comedy</item>
+        <item>@string/n4_genre_drama</item>
+        <item>@string/n4_genre_thriller</item>
+        <item>@string/n4_genre_horror</item>
+        <item>@string/n4_genre_sci_fi</item>
+        <item>@string/n4_genre_fantasy</item>
+        <item>@string/n4_genre_romance</item>
+        <item>@string/n4_genre_crime</item>
+        <item>@string/n4_genre_mystery</item>
+        <item>@string/n4_genre_adventure</item>
+        <item>@string/n4_genre_animation</item>
+        <item>@string/n4_genre_documentary</item>
+        <item>@string/n4_genre_family</item>
+    </string-array>
+
+    <string name="n4_welcome_where_title">Where do you watch?</string>
+    <string name="n4_welcome_where_body">Pick all the screens you use.</string>
+    <string name="n4_welcome_devices_1">Phone</string>
+    <string name="n4_welcome_devices_2">TV</string>
+    <string name="n4_welcome_devices_3">Tablet</string>
+    <string name="n4_welcome_devices_4">Laptop</string>
+    <string-array name="n4_welcome_devices" translatable="false">
+        <item>@string/n4_welcome_devices_1</item>
+        <item>@string/n4_welcome_devices_2</item>
+        <item>@string/n4_welcome_devices_3</item>
+        <item>@string/n4_welcome_devices_4</item>
+    </string-array>
+
+    <string name="n4_welcome_length_title">How long should a movie be?</string>
+    <string name="n4_welcome_length_body">Pick the length you enjoy most.</string>
+    <string name="n4_welcome_lengths_1">Under 90 minutes</string>
+    <string name="n4_welcome_lengths_2">About 2 hours</string>
+    <string name="n4_welcome_lengths_3">Over 2 hours</string>
+    <string name="n4_welcome_lengths_4">Any length</string>
+    <string-array name="n4_welcome_lengths" translatable="false">
+        <item>@string/n4_welcome_lengths_1</item>
+        <item>@string/n4_welcome_lengths_2</item>
+        <item>@string/n4_welcome_lengths_3</item>
+        <item>@string/n4_welcome_lengths_4</item>
+    </string-array>
+    <string name="n4_welcome_lengths_about_1">Short and sweet</string>
+    <string name="n4_welcome_lengths_about_2">Just right for an evening</string>
+    <string name="n4_welcome_lengths_about_3">Big, epic stories</string>
+    <string name="n4_welcome_lengths_about_4">If it\'s good, I stay</string>
+    <string-array name="n4_welcome_lengths_about" translatable="false">
+        <item>@string/n4_welcome_lengths_about_1</item>
+        <item>@string/n4_welcome_lengths_about_2</item>
+        <item>@string/n4_welcome_lengths_about_3</item>
+        <item>@string/n4_welcome_lengths_about_4</item>
+    </string-array>
+
+    <string name="n4_welcome_when_title">When do you usually watch?</string>
+    <string name="n4_welcome_when_body">Pick your favorite time.</string>
+    <string name="n4_welcome_times_1">Morning</string>
+    <string name="n4_welcome_times_2">Afternoon</string>
+    <string name="n4_welcome_times_3">Night</string>
+    <string name="n4_welcome_times_4">Weekends</string>
+    <string-array name="n4_welcome_times" translatable="false">
+        <item>@string/n4_welcome_times_1</item>
+        <item>@string/n4_welcome_times_2</item>
+        <item>@string/n4_welcome_times_3</item>
+        <item>@string/n4_welcome_times_4</item>
+    </string-array>
+
+    <string name="n4_welcome_with_title">Who do you watch with?</string>
+    <string name="n4_welcome_with_body">Pick all that apply.</string>
+    <string name="n4_welcome_company_1">Just me</string>
+    <string name="n4_welcome_company_2">My partner</string>
+    <string name="n4_welcome_company_3">Family</string>
+    <string name="n4_welcome_company_4">Friends</string>
+    <string-array name="n4_welcome_company" translatable="false">
+        <item>@string/n4_welcome_company_1</item>
+        <item>@string/n4_welcome_company_2</item>
+        <item>@string/n4_welcome_company_3</item>
+        <item>@string/n4_welcome_company_4</item>
+    </string-array>
+
+    <string name="n4_welcome_discover_title">Discover movies</string>
+    <string name="n4_welcome_discover_body">Explore movies and TV shows across genres and services. Tap the cards to shuffle them.</string>
+    <string name="n4_welcome_discover_points_1">See what everyone is watching right now</string>
+    <string name="n4_welcome_discover_points_2">Find where to stream, rent or buy</string>
+    <string name="n4_welcome_discover_points_3">Save movies and shows for later</string>
+    <string-array name="n4_welcome_discover_points" translatable="false">
+        <item>@string/n4_welcome_discover_points_1</item>
+        <item>@string/n4_welcome_discover_points_2</item>
+        <item>@string/n4_welcome_discover_points_3</item>
+    </string-array>
+    <string name="n4_cd_welcome_cards">Shuffle the movie cards</string>
+
+    <string name="n4_welcome_swipe_title">Would you watch it?</string>
+    <string name="n4_welcome_swipe_body">Swipe right for yes, left for no.</string>
+    <string name="n4_welcome_swipe_yes">YES</string>
+    <string name="n4_welcome_swipe_no">NO</string>
+    <string name="n4_welcome_swipe_liked">Liked: %1$d</string>
+    <string name="n4_welcome_swipe_ideas_1">A crew lost in deep space</string>
+    <string name="n4_welcome_swipe_ideas_2">A detective with one last case</string>
+    <string name="n4_welcome_swipe_ideas_3">Two strangers fall in love on a train</string>
+    <string name="n4_welcome_swipe_ideas_4">An old house with a dark secret</string>
+    <string name="n4_welcome_swipe_ideas_5">The perfect bank robbery goes wrong</string>
+    <string name="n4_welcome_swipe_ideas_6">A wedding where nothing goes to plan</string>
+    <string name="n4_welcome_swipe_ideas_7">A journey to a hidden kingdom</string>
+    <string-array name="n4_welcome_swipe_ideas" translatable="false">
+        <item>@string/n4_welcome_swipe_ideas_1</item>
+        <item>@string/n4_welcome_swipe_ideas_2</item>
+        <item>@string/n4_welcome_swipe_ideas_3</item>
+        <item>@string/n4_welcome_swipe_ideas_4</item>
+        <item>@string/n4_welcome_swipe_ideas_5</item>
+        <item>@string/n4_welcome_swipe_ideas_6</item>
+        <item>@string/n4_welcome_swipe_ideas_7</item>
+    </string-array>
+
+    <string name="n4_welcome_ready_title">Your entertainment journey starts here!</string>
+    <string name="n4_welcome_ready_body">Everything is ready. Start exploring movies and TV shows now.</string>
+</resources>

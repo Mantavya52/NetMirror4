@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Top of a browse list: Genres row, Sort button / panel, Filters button / panel. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/n4_browse_header_top"
+    android:paddingBottom="@dimen/n4_browse_grid_margin_top">
+
+    <TextView
+        android:id="@+id/n4_browse_genres_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/n4_screen_margin"
+        android:layout_marginEnd="@dimen/n4_screen_margin"
+        android:text="@string/n4_browse_genres"
+        android:textAppearance="@style/TextAppearance.NetMirror4.RailTitle" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/n4_browse_genres"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/n4_discover_collections_header_gap"
+        android:clipToPadding="false"
+        android:nestedScrollingEnabled="false"
+        android:overScrollMode="never"
+        android:paddingHorizontal="@dimen/n4_screen_margin" />
+
+    <TextView
+        android:id="@+id/n4_browse_sort"
+        style="@style/Widget.NetMirror4.Button.Secondary"
+        android:layout_width="match_parent"
+        android:layout_marginStart="@dimen/n4_screen_margin"
+        android:layout_marginTop="@dimen/n4_browse_sort_margin_top"
+        android:layout_marginEnd="@dimen/n4_screen_margin"
+        android:text="@string/n4_browse_sort" />
+
+    <include
+        android:id="@+id/n4_browse_sort_panel"
+        layout="@layout/n4_layout_sort_panel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/n4_screen_margin"
+        android:layout_marginTop="@dimen/n4_browse_sort_margin_top"/>
+
+    <TextView
+        android:id="@+id/n4_browse_filters"
+        style="@style/Widget.NetMirror4.Button.Secondary"
+        android:layout_width="match_parent"
+        android:layout_marginStart="@dimen/n4_screen_margin"
+        android:layout_marginTop="@dimen/n4_browse_button_gap"
+        android:layout_marginEnd="@dimen/n4_screen_margin"
+        android:text="@string/n4_browse_filters" />
+
+    <include
+        android:id="@+id/n4_browse_filter_panel"
+        layout="@layout/n4_layout_filter_panel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/n4_screen_margin"
+        android:layout_marginTop="@dimen/n4_browse_button_gap"
+        android:layout_marginEnd="@dimen/n4_screen_margin" />
+</LinearLayout>

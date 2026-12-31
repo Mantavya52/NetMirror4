@@ -1,0 +1,34 @@
+<!-- Front movie card ; the icon on its circle comes from the page. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="118dp"
+    android:height="172dp"
+    android:viewportWidth="118"
+    android:viewportHeight="172">
+    <path
+        android:fillColor="@color/n4_background"
+        android:pathData="M15,1h88a14,14 0,0 1,14 14v142a14,14 0,0 1,-14 14h-88a14,14 0,0 1,-14 -14v-142a14,14 0,0 1,14 -14z"
+        android:strokeWidth="2"
+        android:strokeColor="@color/n4_accent" />
+    <path android:pathData="M15,8h88a7,7 0,0 1,7 7v99h-102v-99a7,7 0,0 1,7 -7z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endColor="@color/n4_background"
+                android:endX="110"
+                android:endY="114"
+                android:startColor="@color/n4_accent_orange"
+                android:startX="8"
+                android:startY="8"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="@color/n4_accent"
+        android:pathData="M59,37a24,24 0,1 0,0 48a24,24 0,1 0,0 -48z" />
+    <path
+        android:fillColor="@color/n4_white"
+        android:pathData="M16,128h72v8h-72z" />
+    <path
+        android:fillColor="@color/n4_text_secondary"
+        android:pathData="M16,146h48v6h-48z" />
+</vector>

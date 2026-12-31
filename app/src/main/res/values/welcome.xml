@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sizes, colours and styles used only by the onboarding screens. -->
+<resources>
+    <color name="n4_welcome_icon_box">#1FFFFFFF</color>
+    <color name="n4_welcome_glow">#667001CB</color>
+
+    <dimen name="n4_welcome_margin">16dp</dimen>
+    <dimen name="n4_welcome_radius">14dp</dimen>
+    <dimen name="n4_welcome_stroke">1dp</dimen>
+    <dimen name="n4_welcome_stroke_selected">2dp</dimen>
+    <dimen name="n4_welcome_gap">12dp</dimen>
+    <dimen name="n4_welcome_button_height">52dp</dimen>
+    <dimen name="n4_welcome_icon">26dp</dimen>
+    <dimen name="n4_welcome_icon_box_size">52dp</dimen>
+    <dimen name="n4_welcome_card_padding">18dp</dimen>
+    <dimen name="n4_welcome_art_height">280dp</dimen>
+    <dimen name="n4_welcome_art_card_width">132dp</dimen>
+    <dimen name="n4_welcome_art_card_height">192dp</dimen>
+    <dimen name="n4_welcome_art_fan">70dp</dimen>
+    <!-- Centres the icon on the circle of the front card -->
+    <dimen name="n4_welcome_art_icon_top">55dp</dimen>
+    <dimen name="n4_welcome_point_icon_box">40dp</dimen>
+    <dimen name="n4_welcome_idea_icon_box">88dp</dimen>
+    <dimen name="n4_welcome_logo">150dp</dimen>
+    <dimen name="n4_text_welcome_title">@dimen/n4_type_headline</dimen>
+    <dimen name="n4_text_welcome_button">@dimen/n4_type_subtitle</dimen>
+    <dimen name="n4_text_welcome_idea">@dimen/n4_type_screen_title</dimen>
+
+    <style name="TextAppearance.NetMirror4.WelcomeTitle" parent="TextAppearance.NetMirror4.IntroTitle">
+        <item name="android:textSize">@dimen/n4_text_welcome_title</item>
+    </style>
+
+    <style name="TextAppearance.NetMirror4.WelcomeSubtitle" parent="TextAppearance.NetMirror4.RowSubtitle">
+        <item name="android:textSize">@dimen/n4_text_caption</item>
+        <item name="android:textColor">@color/n4_welcome_subtitle_text</item>
+    </style>
+
+    <!-- The big bottom button of every onboarding screen (inside a RelativeLayout). -->
+    <style name="Widget.NetMirror4.Button.Primary.Onboarding">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/n4_welcome_button_height</item>
+        <item name="android:layout_alignParentBottom">true</item>
+        <item name="android:layout_marginStart">@dimen/n4_welcome_margin</item>
+        <item name="android:layout_marginEnd">@dimen/n4_welcome_margin</item>
+        <item name="android:layout_marginBottom">@dimen/n4_space_xl</item>
+        <item name="android:fontFamily">@font/n4_poppins_bold</item>
+        <item name="android:textSize">@dimen/n4_text_welcome_button</item>
+    </style>
+
+    <!-- Tappable answer -->
+    <style name="Widget.NetMirror4.WelcomeOption" parent="">
+        <item name="android:background">@drawable/n4_bg_welcome_option</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style></resources>

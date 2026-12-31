@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only the folder holding the banner sent by "Share with Friends". -->
+<paths>
+    <cache-path
+        name="shared"
+        path="shared/" />
+</paths>

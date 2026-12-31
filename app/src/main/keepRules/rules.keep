@@ -1,0 +1,26 @@
+# Add project specific R8 rules here.
+# AGP will combine all keep rule files in src/main/keepRules to pass to R8
+#
+# For more details, see
+#   https://d.android.com/r/tools/r8/keep-rules
+
+# If your project uses WebView with JS, uncomment the following
+# and specify the fully qualified class name to the JavaScript interface
+# class:
+#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
+#   public *;
+#}
+
+# Gson fills the TMDB response classes by field name (see @SerializedName),
+# so keep their fields and generic signatures if R8 ever processes app code.
+-keepattributes Signature
+-keep class com.example.netmirror4.data.remote.dto.** { *; }
+
+# The on-device library (To See, tracked, seen, ratings) is saved as JSON with Gson,
+# field by field, so renaming N4LibraryEntry's fields would lose saved data.
+-keep class com.example.netmirror4.data.model.N4LibraryEntry { *; }
+
+# The trailer page calls these methods from JavaScript, by name.
+-keepclassmembers class com.example.netmirror4.ui.trailer.N4TrailerActivity$N4Bridge {
+    @android.webkit.JavascriptInterface <methods>;
+}

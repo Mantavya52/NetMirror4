@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Grid version of the poster card (browse lists, search, Watch Next): fills its column,
+    poster kept at 2:3. Same ids as item_poster_card, so N4PosterAdapter binds both.
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/n4_bg_poster_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground">
+
+    <com.example.netmirror4.ui.common.N4RatioImageView
+        android:id="@+id/n4_poster_image"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:background="@color/n4_poster_loading"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop" />
+
+    <TextView
+        android:id="@+id/n4_poster_tv_badge"
+        style="@style/Widget.NetMirror4.PosterTvBadge"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_margin="@dimen/n4_poster_badge_margin" />
+
+    <TextView
+        android:id="@+id/n4_poster_service_badge"
+        style="@style/Widget.NetMirror4.PosterServiceBadge"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="@dimen/n4_poster_badge_margin"
+        tools:text="plex" />
+
+    <RelativeLayout
+        android:id="@+id/n4_poster_info"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_poster_info_height"
+        android:layout_below="@id/n4_poster_image">
+
+        <ImageView
+            android:id="@+id/n4_poster_menu"
+            android:layout_width="@dimen/n4_poster_menu_width"
+            android:layout_height="@dimen/n4_poster_menu_height"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/n4_cd_more_options"
+            android:scaleType="center"
+            android:src="@drawable/n4_ic_more_vert" />
+
+        <TextView
+            android:id="@+id/n4_poster_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginStart="@dimen/n4_poster_info_padding_start"
+            android:layout_marginTop="@dimen/n4_poster_title_margin_top"
+            android:layout_toStartOf="@id/n4_poster_menu"
+            android:ellipsize="end"
+            android:importantForAccessibility="no"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.NetMirror4.PosterTitle"
+            tools:text="It's a Wonderful Life" />
+
+        <LinearLayout
+            android:id="@+id/n4_poster_scores"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="@dimen/n4_poster_info_padding_start"
+            android:layout_marginBottom="@dimen/n4_poster_scores_margin_bottom"
+            android:gravity="center_vertical"
+            android:importantForAccessibility="noHideDescendants"
+            android:orientation="horizontal">
+
+            <TextView style="@style/Widget.NetMirror4.RatingBadge.Small" />
+
+            <TextView
+                android:id="@+id/n4_poster_rating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/n4_poster_score_gap"
+                android:includeFontPadding="false"
+                android:text="@string/n4_poster_no_rating"
+                android:textAppearance="@style/TextAppearance.NetMirror4.PosterScore" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tablets: wider margins keep content readable, text scales up. -->
+<resources>
+    <dimen name="n4_screen_margin">48dp</dimen>
+
+    <!-- Type scale -->
+    <dimen name="n4_type_display">42sp</dimen>
+    <dimen name="n4_type_headline">34sp</dimen>
+    <dimen name="n4_type_screen_title">26sp</dimen>
+    <dimen name="n4_type_section">24sp</dimen>
+    <dimen name="n4_type_subtitle">20sp</dimen>
+    <dimen name="n4_type_body">18sp</dimen>
+    <dimen name="n4_type_label">16sp</dimen>
+    <dimen name="n4_type_caption">15sp</dimen>
+
+    <dimen name="n4_toolbar_height">72dp</dimen>
+    <dimen name="n4_toolbar_icon_button">44dp</dimen>
+    <dimen name="n4_toolbar_icon_padding">11dp</dimen>
+
+    <dimen name="n4_button_height">56dp</dimen>
+    <dimen name="n4_intro_button_width">180dp</dimen>
+
+    <dimen name="n4_row_padding_vertical">22dp</dimen>
+    <dimen name="n4_row_padding_start">24dp</dimen>
+    <dimen name="n4_row_padding_end">24dp</dimen>
+    <dimen name="n4_row_gap">12dp</dimen>
+    <dimen name="n4_row_logo_width">80dp</dimen>
+    <dimen name="n4_row_logo_height">40dp</dimen>
+    <dimen name="n4_row_title_margin_start">24dp</dimen>
+    <dimen name="n4_row_radio_size">26dp</dimen>
+    <dimen name="n4_text_badge">16sp</dimen>
+
+    <!-- Bottom navigation -->
+
+    <!-- Discover -->
+    <dimen name="n4_search_bar_height">52dp</dimen>
+    <dimen name="n4_search_bar_margin_horizontal">56dp</dimen>
+    <dimen name="n4_services_flag_width">44dp</dimen>
+    <dimen name="n4_services_chip_width">68dp</dimen>
+    <dimen name="n4_services_chip_height">34dp</dimen>
+    <dimen name="n4_link_row_height">64dp</dimen>
+
+    <dimen name="n4_poster_card_width">180dp</dimen>
+    <dimen name="n4_poster_image_height">270dp</dimen>
+    <dimen name="n4_poster_info_height">60dp</dimen>
+    <dimen name="n4_poster_card_gap">22dp</dimen>
+    <dimen name="n4_poster_service_badge_width">44dp</dimen>
+    <dimen name="n4_poster_service_badge_height">22dp</dimen>
+    <dimen name="n4_poster_tv_badge_width">22dp</dimen>
+    <dimen name="n4_poster_tv_badge_height">16dp</dimen>
+    <dimen name="n4_text_poster_service_badge">11sp</dimen>
+    <dimen name="n4_text_poster_tv_badge">9sp</dimen>
+    <dimen name="n4_text_rating_badge_small">10sp</dimen>
+
+    <dimen name="n4_promo_button_height">52dp</dimen>
+
+    <dimen name="n4_person_card_width">320dp</dimen>
+    <dimen name="n4_person_card_height">76dp</dimen>
+    <dimen name="n4_person_avatar_size">48dp</dimen>
+
+    <dimen name="n4_showcase_logo_width">68dp</dimen>
+    <dimen name="n4_showcase_logo_height">34dp</dimen>
+    <dimen name="n4_showcase_poster_width">160dp</dimen>
+    <dimen name="n4_showcase_poster_height">240dp</dimen>
+
+    <dimen name="n4_collection_card_width">200dp</dimen>
+    <dimen name="n4_collection_card_half_width">100dp</dimen>
+    <dimen name="n4_collection_card_height">150dp</dimen>
+
+    <!-- Splash -->
+    <dimen name="n4_splash_logo_size">260dp</dimen>
+    <dimen name="n4_splash_glow_radius">340dp</dimen>
+</resources>

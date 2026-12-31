@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Watch Next tab: title, TV / Movies tabs, then the selected tab's list. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <include
+        android:id="@+id/n4_watch_next_toolbar"
+        layout="@layout/n4_layout_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_toolbar_height"
+        android:layout_alignParentTop="true" />
+
+    <include
+        android:id="@+id/n4_watch_next_tabs"
+        layout="@layout/n4_layout_tab_bar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_tab_bar_height"
+        android:layout_below="@id/n4_watch_next_toolbar" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/n4_watch_next_tv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/n4_watch_next_tabs"
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/n4_list_bottom_space" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/n4_watch_next_movies"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/n4_watch_next_tabs"
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/n4_list_bottom_space"
+        android:visibility="gone" />
+</RelativeLayout>

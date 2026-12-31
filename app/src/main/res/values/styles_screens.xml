@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Text appearances and widget styles for the screens after Discover. -->
+<resources>
+
+    <!-- ───── Panels (Sort By / Filters) ───── -->
+
+    <style name="TextAppearance.NetMirror4.PanelTitle" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_semibold</item>
+        <item name="android:textSize">@dimen/n4_text_panel_title</item>
+        <item name="android:textColor">@color/n4_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.NetMirror4.N4SortOption" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_medium</item>
+        <item name="android:textSize">@dimen/n4_text_sort_option</item>
+        <item name="android:textColor">@color/n4_sort_option_text</item>
+    </style>
+
+    <style name="TextAppearance.NetMirror4.FilterLabel" parent="TextAppearance.NetMirror4.N4SortOption">
+        <item name="android:textSize">@dimen/n4_text_filter_label</item>
+        <item name="android:textColor">@color/n4_text_primary</item>
+    </style>
+
+    <!-- Pill showing the chosen range next to a filter label. -->
+    <style name="Widget.NetMirror4.FilterValue" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/n4_bg_filter_value</item>
+        <item name="android:paddingStart">@dimen/n4_space_m</item>
+        <item name="android:paddingEnd">@dimen/n4_space_m</item>
+        <item name="android:paddingTop">@dimen/n4_space_xs</item>
+        <item name="android:paddingBottom">@dimen/n4_space_xs</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textAppearance">@style/TextAppearance.NetMirror4.FilterLabel</item>
+    </style>
+
+    <!-- Range sliders: short, thick white handles on a magenta / light grey track, no value bubble. -->
+    <style name="Widget.NetMirror4.RangeSlider" parent="Widget.MaterialComponents.Slider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/n4_filter_slider_height</item>
+        <item name="trackColorActive">@color/n4_accent</item>
+        <item name="trackColorInactive">@color/n4_slider_inactive</item>
+        <item name="thumbColor">@color/n4_white</item>
+        <item name="haloColor">@color/n4_translucent_button</item>
+        <item name="labelBehavior">gone</item>
+        <item name="tickVisible">false</item>
+        <item name="trackHeight">@dimen/n4_slider_track_height</item>
+        <item name="thumbWidth">@dimen/n4_slider_thumb_width</item>
+        <item name="thumbHeight">@dimen/n4_slider_thumb_height</item>
+    </style>
+
+    <!-- Movies & TV / Movies / TV choice -->
+    <style name="Widget.NetMirror4.TypeOption" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">@dimen/n4_filter_type_height</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/n4_bg_type_option</item>
+        <item name="android:textColor">@color/n4_type_option_text</item>
+        <item name="android:fontFamily">@font/n4_poppins_semibold</item>
+        <item name="android:textSize">@dimen/n4_text_view_all</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- ───── Tabs ───── -->
+
+    <style name="TextAppearance.NetMirror4.Tab" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_semibold</item>
+        <item name="android:textSize">@dimen/n4_text_tab</item>
+        <item name="android:textColor">@color/n4_tab_text</item>
+    </style>
+
+    <style name="TextAppearance.NetMirror4.SubTab" parent="TextAppearance.NetMirror4.Tab">
+        <item name="android:textSize">@dimen/n4_text_sub_tab</item>
+    </style>
+
+    <!-- ───── Details ───── -->
+
+    <style name="TextAppearance.NetMirror4.DetailsTitle" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_semibold</item>
+        <item name="android:textSize">@dimen/n4_text_details_title</item>
+        <item name="android:textColor">@color/n4_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.NetMirror4.DetailsInfo" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_regular</item>
+        <item name="android:textSize">@dimen/n4_text_details_info</item>
+        <item name="android:textColor">@color/n4_text_soft</item>
+    </style>
+
+    <style name="TextAppearance.NetMirror4.Overview" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_regular</item>
+        <item name="android:textSize">@dimen/n4_text_overview</item>
+        <item name="android:textColor">@color/n4_text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.NetMirror4.ActionLabel" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_regular</item>
+        <item name="android:textSize">@dimen/n4_text_action_label</item>
+        <item name="android:textColor">@color/n4_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.NetMirror4.PlayRow" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_regular</item>
+        <item name="android:textSize">@dimen/n4_text_play_row</item>
+        <item name="android:textColor">@color/n4_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.NetMirror4.PlayOffer" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_regular</item>
+        <item name="android:textSize">@dimen/n4_text_play_offer</item>
+        <item name="android:textColor">@color/n4_text_tertiary</item>
+    </style>
+
+    <style name="TextAppearance.NetMirror4.Credit" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_regular</item>
+        <item name="android:textSize">@dimen/n4_text_credit</item>
+        <item name="android:textColor">@color/n4_text_tertiary</item>
+    </style>
+
+    <!-- Round To See / Seen It / Rate It / Trailer button; icon turns magenta when activated. -->
+    <style name="Widget.NetMirror4.ActionCircle" parent="">
+        <item name="android:layout_width">@dimen/n4_action_circle</item>
+        <item name="android:layout_height">@dimen/n4_action_circle</item>
+        <item name="android:padding">@dimen/n4_action_icon_padding</item>
+        <item name="android:background">@drawable/n4_bg_action_circle</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <!-- ───── People rows ───── -->
+
+    <style name="TextAppearance.NetMirror4.PersonRowName" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_semibold</item>
+        <item name="android:textSize">@dimen/n4_text_person_row_name</item>
+        <item name="android:textColor">@color/n4_text_soft</item>
+    </style>
+
+    <style name="TextAppearance.NetMirror4.PersonRowSubtitle" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_regular</item>
+        <item name="android:textSize">@dimen/n4_text_person_row_subtitle</item>
+        <item name="android:textColor">@color/n4_text_secondary</item>
+    </style>
+
+    <!-- ───── Settings ───── -->
+
+    <style name="TextAppearance.NetMirror4.SettingTitle" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_regular</item>
+        <item name="android:textSize">@dimen/n4_text_setting_title</item>
+        <item name="android:textColor">@color/n4_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.NetMirror4.SettingBody" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_regular</item>
+        <item name="android:textSize">@dimen/n4_text_setting_body</item>
+        <item name="android:textColor">@color/n4_text_secondary</item>
+    </style>
+
+    <!-- Grey text under a Settings row title. -->
+    <style name="TextAppearance.NetMirror4.SettingRowBody" parent="TextAppearance.NetMirror4.SettingBody">
+        <item name="android:textSize">@dimen/n4_text_setting_row_body</item>
+    </style>
+
+    <style name="TextAppearance.NetMirror4.Account" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_regular</item>
+        <item name="android:textSize">@dimen/n4_text_account</item>
+        <item name="android:textColor">@color/n4_text_primary</item>
+    </style>
+
+    <!-- Settings switch: round grey/magenta thumb on a thinner track (no Material 3 pill). -->
+    <style name="Widget.NetMirror4.Switch" parent="Widget.AppCompat.CompoundButton.Switch">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:background">@null</item>
+        <item name="android:thumb">@drawable/n4_bg_switch_thumb</item>
+        <item name="track">@drawable/n4_bg_switch_track</item>
+        <item name="switchMinWidth">0dp</item>
+        <item name="switchPadding">0dp</item>
+        <item name="showText">false</item>
+        <item name="thumbTint">@color/n4_switch_thumb</item>
+        <item name="trackTint">@color/n4_switch_track</item>
+    </style>
+
+    <!-- Section heading in Settings ("Your Services", "Account", ...). -->
+    <style name="Widget.NetMirror4.SettingsHeading" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/n4_settings_section_gap</item>
+        <item name="android:layout_marginBottom">@dimen/n4_settings_heading_margin_bottom</item>
+        <item name="android:fontFamily">@font/n4_poppins_semibold</item>
+        <item name="android:textSize">@dimen/n4_text_settings_heading</item>
+        <item name="android:textColor">@color/n4_text_primary</item>
+    </style>
+
+    <!-- Thin divider line between rows. -->
+    <style name="Widget.NetMirror4.Divider" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/n4_divider_height</item>
+        <item name="android:background">@color/n4_line</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <!-- ───── Empty / error states ───── -->
+
+    <style name="TextAppearance.NetMirror4.Empty" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_regular</item>
+        <item name="android:textSize">@dimen/n4_text_empty</item>
+        <item name="android:textColor">@color/n4_text_primary</item>
+    </style>
+
+    <!-- Label at the start of a Send Feedback row. -->
+    <style name="Widget.NetMirror4.FeedbackLabel" parent="">
+        <item name="android:layout_width">@dimen/n4_feedback_label_width</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_alignParentStart">true</item>
+        <item name="android:layout_centerVertical">true</item>
+        <item name="android:textColor">@color/n4_text_primary</item>
+        <item name="android:textSize">@dimen/n4_text_feedback_label</item>
+    </style>
+
+    <!-- Underlined text field (Send Feedback, Search). -->
+    <style name="Widget.NetMirror4.LineInput" parent="">
+        <item name="android:background">@drawable/n4_bg_input_line</item>
+        <item name="android:fontFamily">@font/n4_poppins_regular</item>
+        <item name="android:textSize">@dimen/n4_text_feedback_input</item>
+        <item name="android:textColor">@color/n4_text_primary</item>
+        <item name="android:textColorHint">@color/n4_text_tertiary</item>
+        <item name="android:paddingTop">@dimen/n4_space_s</item>
+        <item name="android:paddingBottom">@dimen/n4_space_s</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:importantForAutofill">no</item>
+    </style>
+
+    <!-- Splash -->
+    <style name="TextAppearance.NetMirror4.SplashTagline" parent="">
+        <item name="android:fontFamily">@font/n4_poppins_medium</item>
+        <item name="android:textSize">@dimen/n4_text_splash_tagline</item>
+        <item name="android:textColor">@color/n4_text_caption</item>
+        <item name="android:letterSpacing">0.2</item>
+    </style>
+
+</resources>

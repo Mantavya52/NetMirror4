@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding screen 13 of 16 (all services in one app): the page, with the button below it. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/n4_onboarding_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.onboarding.N4Onboarding13Activity">
+
+    <ScrollView
+        android:id="@+id/n4_onboarding_page"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginVertical="@dimen/n4_space_m"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/n4_welcome_margin"
+            android:paddingVertical="@dimen/n4_space_m">
+
+            <FrameLayout
+                android:id="@+id/n4_discover_art"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/n4_welcome_art_height"
+                android:background="@drawable/n4_bg_welcome_glow"
+                android:clipChildren="false"
+                android:contentDescription="@string/n4_cd_welcome_cards">
+
+                <ImageView
+                    android:id="@+id/n4_discover_card_left"
+                    android:layout_width="@dimen/n4_welcome_art_card_width"
+                    android:layout_height="@dimen/n4_welcome_art_card_height"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:scaleX="0.9"
+                    android:scaleY="0.9"
+                    android:src="@drawable/n4_art_welcome_card_side" />
+
+                <ImageView
+                    android:id="@+id/n4_discover_card_right"
+                    android:layout_width="@dimen/n4_welcome_art_card_width"
+                    android:layout_height="@dimen/n4_welcome_art_card_height"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:scaleX="0.9"
+                    android:scaleY="0.9"
+                    android:src="@drawable/n4_art_welcome_card_side" />
+
+                <FrameLayout
+                    android:id="@+id/n4_discover_card_main"
+                    android:layout_width="@dimen/n4_welcome_art_card_width"
+                    android:layout_height="@dimen/n4_welcome_art_card_height"
+                    android:layout_gravity="center">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/n4_art_welcome_card_main" />
+
+                    <ImageView
+                        android:id="@+id/n4_discover_card_icon"
+                        android:layout_width="@dimen/n4_welcome_icon"
+                        android:layout_height="@dimen/n4_welcome_icon"
+                        android:layout_gravity="top|center_horizontal"
+                        android:layout_marginTop="@dimen/n4_welcome_art_icon_top"
+                        android:importantForAccessibility="no"
+                        app:tint="@color/n4_white"
+                        android:src="@drawable/n4_ic_welcome_tv" />
+                </FrameLayout>
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/n4_welcome_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/n4_space_m"
+                android:accessibilityHeading="true"
+                android:gravity="center"
+                android:textAppearance="@style/TextAppearance.NetMirror4.WelcomeTitle"
+                tools:targetApi="28"
+                android:text="@string/n4_intro_services_title" />
+
+            <TextView
+                android:id="@+id/n4_welcome_body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/n4_space_s"
+                android:gravity="center"
+                android:textAppearance="@style/TextAppearance.NetMirror4.IntroBody"
+                android:text="@string/n4_intro_services_body" />
+
+            <LinearLayout
+                android:id="@+id/n4_welcome_points"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/n4_space_s"
+                android:orientation="vertical" />
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/n4_onboarding_button"
+        style="@style/Widget.NetMirror4.Button.Primary.Onboarding"
+        android:text="@string/n4_welcome_continue" />
+</LinearLayout>

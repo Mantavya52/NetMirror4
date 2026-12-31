@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Show name over the "Mark Season Seen" button. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/n4_screen_margin"
+    android:paddingTop="@dimen/n4_space_l"
+    android:paddingEnd="@dimen/n4_screen_margin"
+    android:paddingBottom="@dimen/n4_space_l">
+
+    <TextView
+        android:id="@+id/n4_episodes_show"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textAppearance="@style/TextAppearance.NetMirror4.RailTitle"
+        tools:text="Rick and Morty" />
+
+    <TextView
+        android:id="@+id/n4_episodes_mark_all"
+        style="@style/Widget.NetMirror4.Button.Secondary"
+        android:layout_width="match_parent"
+        android:layout_marginTop="@dimen/n4_space_l"
+        android:text="@string/n4_episodes_mark_all" />
+</LinearLayout>

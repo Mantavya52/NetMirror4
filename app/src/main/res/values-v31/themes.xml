@@ -1,0 +1,10 @@
+<resources>
+    <!--
+        Android 12+ always shows its own splash first. It is left plain navy here, so the
+        animated logo of N4SplashActivity isn't preceded by a second, still one.
+    -->
+    <style name="Theme.NetMirror4.Splash" parent="Base.Theme.NetMirror4.Splash">
+        <item name="android:windowSplashScreenBackground">@color/n4_brand_navy</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+</resources>

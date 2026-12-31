@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One service in "All Options to Play": badge, name, offer type; divider underneath. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/n4_sheet_row_height"
+    android:foreground="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingStart="@dimen/n4_screen_margin"
+    android:paddingEnd="@dimen/n4_screen_margin">
+
+    <TextView
+        android:id="@+id/n4_option_logo"
+        style="@style/Widget.NetMirror4.LogoBadge"
+        android:layout_width="@dimen/n4_sheet_logo_width"
+        android:layout_height="@dimen/n4_sheet_logo_height"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:importantForAccessibility="no"
+        tools:text="hulu" />
+
+    <TextView
+        android:id="@+id/n4_option_offer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/n4_space_s"
+        android:fontFamily="@font/n4_poppins_regular"
+        android:textColor="@color/n4_sheet_text_secondary"
+        android:textSize="@dimen/n4_text_sheet_offer"
+        tools:text="Multiple" />
+
+    <TextView
+        android:id="@+id/n4_option_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/n4_space_xl"
+        android:layout_toStartOf="@id/n4_option_offer"
+        android:layout_toEndOf="@id/n4_option_logo"
+        android:ellipsize="end"
+        android:fontFamily="@font/n4_poppins_semibold"
+        android:maxLines="1"
+        android:textColor="@color/n4_sheet_text"
+        android:textSize="@dimen/n4_text_sheet_name"
+        tools:text="Hulu" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_divider_height"
+        android:layout_alignParentBottom="true"
+        android:background="@color/n4_sheet_divider" />
+</RelativeLayout>

@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Default dimensions (compact phones).
+    values-h720dp  -> taller phones (matches the reference screenshots).
+    values-sw600dp -> tablets.
+-->
+<resources>
+    <!-- Spacing scale -->
+    <dimen name="n4_space_xxs">2dp</dimen>
+    <dimen name="n4_space_xs">4dp</dimen>
+    <dimen name="n4_space_s">8dp</dimen>
+    <dimen name="n4_space_m">12dp</dimen>
+    <dimen name="n4_space_l">16dp</dimen>
+    <dimen name="n4_space_xl">24dp</dimen>
+
+    <!-- Screen edges -->
+    <dimen name="n4_screen_margin">9dp</dimen>
+
+    <!-- Corners -->
+    <dimen name="n4_radius_s">3dp</dimen>
+    <dimen name="n4_radius_m">5dp</dimen>
+    <dimen name="n4_radius_l">8dp</dimen>
+
+    <!-- Type scale: the only place text sizes are set. Every text_* size points to one of these. -->
+    <dimen name="n4_type_display">30sp</dimen>
+    <dimen name="n4_type_headline">24sp</dimen>
+    <dimen name="n4_type_screen_title">20sp</dimen>
+    <dimen name="n4_type_section">18sp</dimen>
+    <dimen name="n4_type_subtitle">16sp</dimen>
+    <dimen name="n4_type_body">14sp</dimen>
+    <dimen name="n4_type_label">13sp</dimen>
+    <dimen name="n4_type_caption">12sp</dimen>
+
+    <!-- Text sizes by use -->
+    <dimen name="n4_text_toolbar">@dimen/n4_type_screen_title</dimen>
+    <dimen name="n4_text_row_title">@dimen/n4_type_subtitle</dimen>
+    <dimen name="n4_text_body">@dimen/n4_type_body</dimen>
+    <dimen name="n4_text_body_large">@dimen/n4_type_body</dimen>
+    <dimen name="n4_text_button">@dimen/n4_type_subtitle</dimen>
+    <dimen name="n4_text_section_header">@dimen/n4_type_section</dimen>
+    <dimen name="n4_text_intro_title">@dimen/n4_type_display</dimen>
+    <dimen name="n4_text_intro_body">@dimen/n4_type_body</dimen>
+    <dimen name="n4_text_caption">@dimen/n4_type_label</dimen>
+    <dimen name="n4_text_badge">13sp</dimen>
+
+    <!-- Toolbar -->
+    <dimen name="n4_toolbar_height">56dp</dimen>
+    <dimen name="n4_toolbar_icon_button">32dp</dimen>
+    <dimen name="n4_toolbar_icon_padding">8dp</dimen>
+
+    <!-- Buttons -->
+    <dimen name="n4_button_height">44dp</dimen>
+    <dimen name="n4_button_radius">8dp</dimen>
+    <dimen name="n4_intro_button_width">129dp</dimen>
+
+    <!-- Watch Next empty state art -->
+    <dimen name="n4_art_track_width">259dp</dimen>
+    <dimen name="n4_art_track_height">200dp</dimen>
+    <dimen name="n4_art_track_frame_x">11dp</dimen>
+    <dimen name="n4_art_track_frame_width">248dp</dimen>
+    <dimen name="n4_art_track_frame_height">196dp</dimen>
+    <dimen name="n4_art_track_poster_x">29dp</dimen>
+    <dimen name="n4_art_track_poster_y">20dp</dimen>
+    <dimen name="n4_art_track_poster_width">210dp</dimen>
+    <dimen name="n4_art_track_poster_height">156dp</dimen>
+    <dimen name="n4_art_track_caption_y">144dp</dimen>
+    <dimen name="n4_art_track_caption_width">135dp</dimen>
+    <dimen name="n4_art_track_caption_height">56dp</dimen>
+    <dimen name="n4_art_track_caption_padding">15dp</dimen>
+
+    <!-- Dashed neon frame -->
+    <dimen name="n4_neon_stroke">2.5dp</dimen>
+    <dimen name="n4_neon_dash">10dp</dimen>
+    <dimen name="n4_neon_gap">7dp</dimen>
+    <dimen name="n4_neon_glow">6dp</dimen>
+
+    <!-- Selectable rows (country + service cards) -->
+    <dimen name="n4_row_padding_vertical">17dp</dimen>
+    <dimen name="n4_row_padding_start">17dp</dimen>
+    <dimen name="n4_row_padding_end">18dp</dimen>
+    <dimen name="n4_row_gap">8dp</dimen>
+    <dimen name="n4_row_logo_width">60dp</dimen>
+    <dimen name="n4_row_logo_height">30dp</dimen>
+    <dimen name="n4_row_title_margin_start">17dp</dimen>
+    <dimen name="n4_row_radio_size">20dp</dimen>
+
+    <!-- List screen spacing -->
+    <dimen name="n4_list_description_margin_top">16dp</dimen>
+    <dimen name="n4_list_top_gap">24dp</dimen>
+    <dimen name="n4_list_bottom_space">96dp</dimen>
+    <dimen name="n4_section_header_padding_top">30dp</dimen>
+    <dimen name="n4_section_header_padding_bottom">20dp</dimen>
+    <dimen name="n4_services_link_margin_bottom">40dp</dimen>
+
+    <!-- Badges -->
+    <dimen name="n4_badge_rating_padding_h">3dp</dimen>
+    <dimen name="n4_badge_rating_padding_v">1dp</dimen>
+    <dimen name="n4_badge_rating_text">10sp</dimen>
+    <dimen name="n4_divider_height">1dp</dimen>
+
+    <!-- ───── Main screen: bottom navigation ───── -->
+    <dimen name="n4_nav_padding_top">6dp</dimen>
+    <dimen name="n4_nav_padding_bottom">4dp</dimen>
+    <dimen name="n4_nav_item_padding_vertical">2dp</dimen>
+    <dimen name="n4_nav_icon_gap">2dp</dimen>
+    <dimen name="n4_text_nav_label">@dimen/n4_type_caption</dimen>
+
+    <!-- ───── Discover ───── -->
+
+    <!-- Pinned search bar -->
+    <dimen name="n4_search_bar_height">42dp</dimen>
+    <dimen name="n4_search_bar_margin_horizontal">17dp</dimen>
+    <dimen name="n4_search_bar_margin_top">10dp</dimen>
+    <dimen name="n4_search_bar_margin_bottom">3dp</dimen>
+    <dimen name="n4_search_bar_icon_gap">6dp</dimen>
+    <dimen name="n4_text_search_bar">@dimen/n4_type_subtitle</dimen>
+
+    <!-- Vertical rhythm between sections -->
+    <dimen name="n4_discover_top_gap">38dp</dimen>
+    <dimen name="n4_discover_section_gap">40dp</dimen>
+    <dimen name="n4_discover_header_gap">18dp</dimen>
+    <dimen name="n4_discover_section_bottom">20dp</dimen>
+    <dimen name="n4_discover_collections_header_gap">25dp</dimen>
+    <dimen name="n4_text_rail_title">@dimen/n4_type_section</dimen>
+    <dimen name="n4_text_view_all">@dimen/n4_type_body</dimen>
+
+    <!-- Browse Your Services -->
+    <dimen name="n4_text_edit">@dimen/n4_type_body</dimen>
+    <dimen name="n4_services_edit_margin_start">12dp</dimen>
+    <dimen name="n4_services_flag_width">34dp</dimen>
+    <dimen name="n4_services_box_margin_top">9dp</dimen>
+    <dimen name="n4_services_box_radius">6dp</dimen>
+    <dimen name="n4_services_box_padding_horizontal">11dp</dimen>
+    <dimen name="n4_services_box_padding_vertical">9dp</dimen>
+    <dimen name="n4_services_chip_width">51dp</dimen>
+    <dimen name="n4_services_chip_height">25dp</dimen>
+    <dimen name="n4_services_chip_gap">9dp</dimen>
+    <dimen name="n4_services_divider_margin_top">17dp</dimen>
+
+    <!-- Movies / TV Shows / Recently Added rows -->
+    <dimen name="n4_link_row_height">52dp</dimen>
+    <dimen name="n4_link_icon_margin_start">9dp</dimen>
+    <dimen name="n4_link_text_margin_start">9dp</dimen>
+    <dimen name="n4_link_chevron_margin_end">8dp</dimen>
+    <dimen name="n4_text_link_row">@dimen/n4_type_subtitle</dimen>
+
+    <!-- Poster cards (poster is 2:3, info strip underneath) -->
+    <dimen name="n4_poster_card_width">137dp</dimen>
+    <dimen name="n4_poster_image_height">206dp</dimen>
+    <dimen name="n4_poster_info_height">48dp</dimen>
+    <dimen name="n4_poster_card_radius">8dp</dimen>
+    <dimen name="n4_poster_card_gap">17dp</dimen>
+    <dimen name="n4_poster_info_padding_start">9dp</dimen>
+    <dimen name="n4_poster_title_margin_top">3dp</dimen>
+    <dimen name="n4_poster_scores_margin_bottom">5dp</dimen>
+    <dimen name="n4_poster_score_gap">4dp</dimen>
+    <dimen name="n4_poster_menu_width">32dp</dimen>
+    <dimen name="n4_poster_menu_height">40dp</dimen>
+    <dimen name="n4_poster_badge_margin">4dp</dimen>
+    <dimen name="n4_poster_badge_radius">4dp</dimen>
+    <dimen name="n4_poster_service_badge_width">34dp</dimen>
+    <dimen name="n4_poster_service_badge_height">17dp</dimen>
+    <dimen name="n4_poster_tv_badge_width">16dp</dimen>
+    <dimen name="n4_poster_tv_badge_height">12dp</dimen>
+    <dimen name="n4_text_poster_title">@dimen/n4_type_label</dimen>
+    <dimen name="n4_text_poster_score">@dimen/n4_type_label</dimen>
+    <dimen name="n4_text_poster_service_badge">9sp</dimen>
+    <dimen name="n4_text_poster_tv_badge">7sp</dimen>
+    <dimen name="n4_text_rating_badge_small">8sp</dimen>
+
+    <!-- Promo cards (Search Party / Roulette) -->
+    <dimen name="n4_discover_card_radius">9dp</dimen>
+    <dimen name="n4_promo_margin_top">44dp</dimen>
+    <dimen name="n4_promo_margin_bottom">15dp</dimen>
+    <dimen name="n4_promo_padding">17dp</dimen>
+    <dimen name="n4_promo_padding_top">19dp</dimen>
+    <dimen name="n4_promo_icon_margin_top">6dp</dimen>
+    <dimen name="n4_promo_text_margin_start">11dp</dimen>
+    <dimen name="n4_promo_body_margin_top">7dp</dimen>
+    <dimen name="n4_promo_button_margin_top">23dp</dimen>
+    <dimen name="n4_promo_button_height">42dp</dimen>
+    <dimen name="n4_text_promo_title">@dimen/n4_type_subtitle</dimen>
+    <dimen name="n4_text_promo_body">@dimen/n4_type_body</dimen>
+
+    <!-- Popular Actors & Directors -->
+    <dimen name="n4_person_card_width">261dp</dimen>
+    <dimen name="n4_person_card_height">63dp</dimen>
+    <dimen name="n4_person_card_gap">12dp</dimen>
+    <dimen name="n4_person_card_padding">15dp</dimen>
+    <dimen name="n4_person_avatar_size">38dp</dimen>
+    <dimen name="n4_text_person_name">@dimen/n4_type_subtitle</dimen>
+    <dimen name="n4_text_person_initials">@dimen/n4_type_label</dimen>
+
+    <!-- Browse by Service -->
+    <dimen name="n4_showcase_padding">18dp</dimen>
+    <dimen name="n4_showcase_padding_bottom">20dp</dimen>
+    <dimen name="n4_showcase_radius">5dp</dimen>
+    <dimen name="n4_showcase_gap">13dp</dimen>
+    <dimen name="n4_showcase_logo_width">51dp</dimen>
+    <dimen name="n4_showcase_logo_height">26dp</dimen>
+    <dimen name="n4_showcase_title_margin_start">17dp</dimen>
+    <dimen name="n4_showcase_posters_margin_top">20dp</dimen>
+    <dimen name="n4_showcase_poster_width">128dp</dimen>
+    <dimen name="n4_showcase_poster_height">192dp</dimen>
+    <dimen name="n4_showcase_poster_gap">13dp</dimen>
+    <dimen name="n4_text_showcase_title">@dimen/n4_type_section</dimen>
+
+    <!-- Featured Collections -->
+    <dimen name="n4_collection_card_width">148dp</dimen>
+    <dimen name="n4_collection_card_half_width">74dp</dimen>
+    <dimen name="n4_collection_card_height">111dp</dimen>
+    <dimen name="n4_collection_card_gap">17dp</dimen>
+    <dimen name="n4_collection_title_padding">10dp</dimen>
+    <dimen name="n4_text_collection_title">@dimen/n4_type_subtitle</dimen>
+
+    <!-- Splash -->
+    <dimen name="n4_splash_logo_size">180dp</dimen>
+    <dimen name="n4_splash_glow_radius">220dp</dimen>
+    <dimen name="n4_splash_spark_radius">3dp</dimen>
+    <dimen name="n4_splash_spark_speed">260dp</dimen>
+    <dimen name="n4_text_splash_tagline">@dimen/n4_type_label</dimen>
+</resources>

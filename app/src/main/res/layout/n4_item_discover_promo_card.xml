@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Search Party / Roulette card: neon artwork, title, description and a full-width button. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/n4_screen_margin"
+    android:layout_marginTop="@dimen/n4_promo_margin_top"
+    android:layout_marginEnd="@dimen/n4_screen_margin"
+    android:layout_marginBottom="@dimen/n4_promo_margin_bottom"
+    android:background="@drawable/n4_bg_discover_card"
+    android:paddingStart="@dimen/n4_promo_padding"
+    android:paddingTop="@dimen/n4_promo_padding_top"
+    android:paddingEnd="@dimen/n4_promo_padding"
+    android:paddingBottom="@dimen/n4_promo_padding">
+
+    <RelativeLayout
+        android:id="@+id/n4_promo_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true">
+
+        <ImageView
+            android:id="@+id/n4_promo_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="@dimen/n4_promo_icon_margin_top"
+            android:importantForAccessibility="no"
+            tools:src="@drawable/n4_ic_promo_roulette" />
+
+        <TextView
+            android:id="@+id/n4_promo_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_marginStart="@dimen/n4_promo_text_margin_start"
+            android:layout_toEndOf="@id/n4_promo_icon"
+            android:textAppearance="@style/TextAppearance.NetMirror4.PromoTitle"
+            tools:text="Still Looking?" />
+
+        <TextView
+            android:id="@+id/n4_promo_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/n4_promo_title"
+            android:layout_alignStart="@id/n4_promo_title"
+            android:layout_marginTop="@dimen/n4_promo_body_margin_top"
+            android:lineSpacingMultiplier="1.0"
+            android:textAppearance="@style/TextAppearance.NetMirror4.PromoBody"
+            tools:text="Let chaos take control with Movies &amp; TV Roulette" />
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/n4_promo_button"
+        style="@style/Widget.NetMirror4.Button.Card"
+        android:layout_width="match_parent"
+        android:layout_below="@id/n4_promo_content"
+        android:layout_marginTop="@dimen/n4_promo_button_margin_top"
+        tools:text="Movies &amp; TV Roulette" />
+</RelativeLayout>

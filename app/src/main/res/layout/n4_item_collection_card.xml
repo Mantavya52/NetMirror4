@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Featured Collections" card: tinted box, or a see-through poster (genres), with a centred title. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="@dimen/n4_collection_card_width"
+    android:layout_height="@dimen/n4_collection_card_height"
+    android:background="@drawable/n4_bg_collection_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="@drawable/n4_fg_collection_split">
+
+    <ImageView
+        android:id="@+id/n4_collection_poster"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.5"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/n4_collection_title"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="2"
+        android:padding="@dimen/n4_collection_title_padding"
+        android:textAppearance="@style/TextAppearance.NetMirror4.CollectionTitle"
+        tools:text="Female Directors" />
+</FrameLayout>

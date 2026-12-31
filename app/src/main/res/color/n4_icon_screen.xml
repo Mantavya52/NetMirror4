@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen of the TV, phone, tablet and laptop icons, as in the logo (24 x 24 icons). -->
+<gradient xmlns:android="http://schemas.android.com/apk/res/android"
+    android:endX="20"
+    android:endY="19"
+    android:startX="4"
+    android:startY="6"
+    android:type="linear">
+    <item android:color="#5A18B8" android:offset="0" />
+    <item android:color="#C5127F" android:offset="0.5" />
+    <item android:color="#FF7A14" android:offset="1" />
+</gradient>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Rate It": five stars, whole stars only. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/n4_space_l"
+    android:paddingBottom="@dimen/n4_space_s">
+
+    <RatingBar
+        android:id="@+id/n4_rate_stars"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:numStars="5"
+        android:progressBackgroundTint="@color/n4_text_tertiary"
+        android:progressTint="@color/n4_accent"
+        android:secondaryProgressTint="@color/n4_accent"
+        android:stepSize="1" />
+</FrameLayout>

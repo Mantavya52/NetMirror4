@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- n4_icon_violet for the large promo artwork. -->
+<gradient xmlns:android="http://schemas.android.com/apk/res/android"
+    android:endX="175"
+    android:endY="100"
+    android:startX="5"
+    android:startY="20"
+    android:type="linear">
+    <item android:color="#D9A6FF" android:offset="0" />
+    <item android:color="#A45CFF" android:offset="0.5" />
+    <item android:color="#7A35F0" android:offset="1" />
+</gradient>

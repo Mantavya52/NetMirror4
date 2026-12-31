@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Full-width answer: title, optional second line, radio button on the right. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.NetMirror4.WelcomeOption"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="@dimen/n4_welcome_card_padding">
+
+    <ImageView
+        android:id="@+id/n4_welcome_option_check"
+        android:layout_width="@dimen/n4_row_radio_size"
+        android:layout_height="@dimen/n4_row_radio_size"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:importantForAccessibility="no"
+        android:scaleType="centerInside"
+        android:src="@drawable/n4_selector_radio" />
+
+    <TextView
+        android:id="@+id/n4_welcome_option_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/n4_space_m"
+        android:layout_toStartOf="@id/n4_welcome_option_check"
+        android:textAppearance="@style/TextAppearance.NetMirror4.RowTitle.Bold"
+        tools:text="Movies" />
+
+    <TextView
+        android:id="@+id/n4_welcome_option_subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/n4_welcome_option_title"
+        android:layout_alignEnd="@id/n4_welcome_option_title"
+        android:layout_marginTop="@dimen/n4_space_xs"
+        android:textAppearance="@style/TextAppearance.NetMirror4.WelcomeSubtitle"
+        tools:text="Feature films and big-screen stories" />
+</RelativeLayout>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Top of the TV tab: "All Tracked TV" row, "Your Episodes", Continue Watching / Coming Soon. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/n4_space_xl">
+
+    <RelativeLayout
+        android:id="@+id/n4_watch_next_all_tracked"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_all_tracked_height"
+        android:background="@drawable/n4_bg_row_ripple"
+        android:clickable="true"
+        android:focusable="true"
+        android:paddingStart="@dimen/n4_screen_margin"
+        android:paddingEnd="@dimen/n4_screen_margin">
+
+        <ImageView
+            android:id="@+id/n4_watch_next_all_tracked_icon"
+            android:layout_width="@dimen/n4_info_icon_size"
+            android:layout_height="@dimen/n4_info_icon_size"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:importantForAccessibility="no"
+            android:src="@drawable/n4_ic_send" />
+
+        <ImageView
+            android:id="@+id/n4_watch_next_all_tracked_chevron"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:importantForAccessibility="no"
+            android:src="@drawable/n4_ic_chevron_right" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="@dimen/n4_space_m"
+            android:layout_toStartOf="@id/n4_watch_next_all_tracked_chevron"
+            android:layout_toEndOf="@id/n4_watch_next_all_tracked_icon"
+            android:fontFamily="@font/n4_poppins_semibold"
+            android:text="@string/n4_watch_next_all_tracked"
+            android:textColor="@color/n4_text_primary"
+            android:textSize="@dimen/n4_text_all_tracked" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/n4_divider_height"
+            android:layout_alignParentBottom="true"
+            android:background="@color/n4_line" />
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/n4_screen_margin"
+        android:layout_marginTop="@dimen/n4_watch_next_title_margin_top"
+        android:layout_marginEnd="@dimen/n4_screen_margin"
+        android:text="@string/n4_watch_next_your_episodes"
+        android:textAppearance="@style/TextAppearance.NetMirror4.RailTitle" />
+
+    <include
+        android:id="@+id/n4_watch_next_episode_tabs"
+        layout="@layout/n4_layout_sub_tabs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/n4_watch_next_sub_tabs_margin_top" />
+</LinearLayout>

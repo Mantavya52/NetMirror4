@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Grey poster shown until artwork loads -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/n4_poster_loading" />
+    <corners android:radius="@dimen/n4_radius_s" />
+</shape>

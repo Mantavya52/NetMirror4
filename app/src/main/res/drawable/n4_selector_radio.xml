@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Radio button: empty ring, filled with a magenta dot when picked. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/n4_ic_welcome_radio_on" android:state_selected="true" />
+    <item android:drawable="@drawable/n4_ic_welcome_radio_off" />
+</selector>

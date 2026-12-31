@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Reusable top bar: optional round back button on the left,
+    centred title, optional action icon on the right. Configure it via N4ToolbarController.
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/n4_toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/n4_toolbar_height"
+    android:paddingStart="@dimen/n4_screen_margin"
+    android:paddingEnd="@dimen/n4_screen_margin">
+
+    <ImageButton
+        android:id="@+id/n4_toolbar_nav"
+        style="@style/Widget.NetMirror4.CircleIconButton"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:contentDescription="@string/n4_action_back"
+        android:src="@drawable/n4_ic_back"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/n4_toolbar_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_marginStart="@dimen/n4_toolbar_height"
+        android:layout_marginEnd="@dimen/n4_toolbar_height"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textAppearance="@style/TextAppearance.NetMirror4.Toolbar" />
+
+    <!-- Content description is set in code by the screen that shows this action. -->
+    <ImageButton
+        android:id="@+id/n4_toolbar_action"
+        android:layout_width="@dimen/n4_toolbar_icon_button"
+        android:layout_height="@dimen/n4_toolbar_icon_button"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:scaleType="fitCenter"
+        android:visibility="gone"
+        tools:ignore="ContentDescription" />
+</RelativeLayout>

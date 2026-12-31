@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Two small text tabs, the selected one underlined in magenta. Driven by N4SubTabsController. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/n4_screen_margin"
+    android:paddingEnd="@dimen/n4_screen_margin">
+
+    <TextView
+        android:id="@+id/n4_sub_tab_first"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:background="?attr/selectableItemBackground"
+        android:maxLines="1"
+        android:textAppearance="@style/TextAppearance.NetMirror4.SubTab"
+        tools:text="Continue Watching" />
+
+    <View
+        android:id="@+id/n4_sub_tab_first_line"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/n4_sub_tab_underline"
+        android:layout_below="@id/n4_sub_tab_first"
+        android:layout_alignStart="@id/n4_sub_tab_first"
+        android:layout_alignEnd="@id/n4_sub_tab_first"
+        android:layout_marginTop="@dimen/n4_sub_tab_underline_gap"
+        android:background="@drawable/n4_bg_tab_indicator" />
+
+    <TextView
+        android:id="@+id/n4_sub_tab_second"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="@dimen/n4_sub_tab_gap"
+        android:layout_toEndOf="@id/n4_sub_tab_first"
+        android:background="?attr/selectableItemBackground"
+        android:maxLines="1"
+        android:textAppearance="@style/TextAppearance.NetMirror4.SubTab"
+        tools:text="Coming Soon" />
+
+    <View
+        android:id="@+id/n4_sub_tab_second_line"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/n4_sub_tab_underline"
+        android:layout_below="@id/n4_sub_tab_second"
+        android:layout_alignStart="@id/n4_sub_tab_second"
+        android:layout_alignEnd="@id/n4_sub_tab_second"
+        android:layout_marginTop="@dimen/n4_sub_tab_underline_gap"
+        android:background="@drawable/n4_bg_tab_indicator"
+        android:visibility="invisible" />
+</RelativeLayout>

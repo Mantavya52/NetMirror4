@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Search Party: Invite Friends, the round's settings (services, Sort & Filter), then the
+    Swipe / Matches tabs. Players take turns swiping the same cards on this phone.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/n4_party_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/n4_party_toolbar"
+        layout="@layout/n4_layout_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_toolbar_height" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/n4_party_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/n4_list_bottom_space">
+
+            <TextView
+                android:id="@+id/n4_party_invite"
+                style="@style/Widget.NetMirror4.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                android:text="@string/n4_party_invite" />
+
+            <TextView
+                android:id="@+id/n4_party_players"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                android:layout_marginTop="@dimen/n4_space_s"
+                android:gravity="center"
+                android:textAppearance="@style/TextAppearance.NetMirror4.DetailsInfo" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                android:layout_marginTop="@dimen/n4_party_section_gap"
+                android:text="@string/n4_party_settings"
+                android:textAppearance="@style/TextAppearance.NetMirror4.SettingBody"
+                android:textColor="@color/n4_text_primary" />
+
+            <HorizontalScrollView
+                android:id="@+id/n4_party_chips_scroll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                android:layout_marginTop="@dimen/n4_space_m"
+                android:fillViewport="true"
+                android:overScrollMode="never"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/n4_party_chips"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/n4_bg_services_box"
+                    android:divider="@drawable/n4_divider_services_chip"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="@dimen/n4_services_box_padding_horizontal"
+                    android:paddingVertical="@dimen/n4_services_box_padding_vertical"
+                    android:showDividers="middle" />
+            </HorizontalScrollView>
+
+            <TextView
+                android:id="@+id/n4_party_sort_filter"
+                style="@style/Widget.NetMirror4.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                android:layout_marginTop="@dimen/n4_party_section_gap"
+                android:text="@string/n4_party_sort_filter" />
+
+            <include
+                android:id="@+id/n4_party_sort_panel"
+                layout="@layout/n4_layout_sort_panel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                android:layout_marginTop="@dimen/n4_party_section_gap" />
+
+            <include
+                android:id="@+id/n4_party_filter_panel"
+                layout="@layout/n4_layout_filter_panel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                android:layout_marginTop="@dimen/n4_space_m" />
+
+            <include
+                android:id="@+id/n4_party_tabs"
+                layout="@layout/n4_layout_tab_bar"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/n4_tab_bar_height"
+                android:layout_marginTop="@dimen/n4_party_section_gap" />
+
+            <include
+                android:id="@+id/n4_party_swipe_page"
+                layout="@layout/n4_layout_party_swipe" />
+
+            <LinearLayout
+                android:id="@+id/n4_party_matches_page"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/n4_party_matches_empty"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/n4_empty_text_margin_horizontal"
+                    android:layout_marginTop="@dimen/n4_empty_text_margin_top"
+                    android:gravity="center"
+                    android:text="@string/n4_party_no_matches"
+                    android:textAppearance="@style/TextAppearance.NetMirror4.Empty" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/n4_party_matches"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    android:paddingTop="@dimen/n4_browse_grid_gap"
+                    android:scrollbars="none" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <include
+        android:id="@+id/n4_party_bottom_nav"
+        layout="@layout/n4_layout_bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

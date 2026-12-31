@@ -1,0 +1,3 @@
+<resources>
+    <!-- Intentionally empty: the app is dark-only, so values/themes.xml covers night mode too. -->
+</resources>

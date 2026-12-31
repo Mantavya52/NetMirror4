@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Title details: title, IMDb + NetMirror4 scores, age rating, genres, year / length, overview,
+    To See / Seen It / Rate It / Trailer, where to play it, seasons, related rows, the score
+    ring, cast & crew and Send Feedback. Back and Share float over the scrolling page.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/n4_details_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/n4_details_scroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingTop="@dimen/n4_details_top_bar_height"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/n4_details_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="@dimen/n4_space_xl"
+                android:paddingBottom="@dimen/n4_details_bottom_space">
+
+                <TextView
+                    android:id="@+id/n4_details_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                    android:textAppearance="@style/TextAppearance.NetMirror4.DetailsTitle"
+                    tools:text="Jingle All the Way" />
+
+                <!-- TMDB user rating -->
+                <LinearLayout
+                    android:id="@+id/n4_details_scores"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/n4_screen_margin"
+                    android:layout_marginTop="@dimen/n4_details_scores_margin_top"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Widget.NetMirror4.RatingBadge"
+                        android:importantForAccessibility="no"
+                        android:textSize="@dimen/n4_details_rating_badge_text" />
+
+                    <TextView
+                        android:id="@+id/n4_details_rating"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/n4_space_s"
+                        android:fontFamily="@font/n4_poppins_semibold"
+                        android:text="@string/n4_poster_no_rating"
+                        android:textColor="@color/n4_text_primary"
+                        android:textSize="@dimen/n4_text_details_rating" />
+                </LinearLayout>
+
+                <!-- Age rating box and genres -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                    android:layout_marginTop="@dimen/n4_details_info_margin_top"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/n4_details_cert"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/n4_cert_height"
+                        android:layout_marginEnd="@dimen/n4_details_info_gap"
+                        android:background="@drawable/n4_bg_cert_box"
+                        android:gravity="center"
+                        android:minWidth="@dimen/n4_cert_min_width"
+                        android:paddingHorizontal="@dimen/n4_space_xs"
+                        android:textAppearance="@style/TextAppearance.NetMirror4.DetailsInfo"
+                        android:textSize="@dimen/n4_text_cert"
+                        android:visibility="gone"
+                        tools:text="7+"
+                        tools:visibility="visible" />
+
+                    <TextView
+                        android:id="@+id/n4_details_genres"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="2"
+                        android:textAppearance="@style/TextAppearance.NetMirror4.DetailsInfo"
+                        tools:text="Action &amp; Adventure, Family" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/n4_details_year"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                    android:layout_marginTop="@dimen/n4_details_info_margin_top"
+                    android:textAppearance="@style/TextAppearance.NetMirror4.DetailsInfo"
+                    tools:text="1996    1hr29m" />
+
+                <TextView
+                    android:id="@+id/n4_details_overview"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                    android:layout_marginTop="@dimen/n4_details_overview_margin_top"
+                    android:lineSpacingMultiplier="1.0"
+                    android:textAppearance="@style/TextAppearance.NetMirror4.Overview"
+                    tools:text="A father vows to get his son a Turbo Man action figure for Christmas." />
+
+                <!-- To See / Seen It / Rate It / Trailer (added in code) -->
+                <LinearLayout
+                    android:id="@+id/n4_details_actions"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/n4_details_actions_margin_top"
+                    android:orientation="horizontal" />
+
+                <!-- Play On ... rows (added in code) -->
+                <LinearLayout
+                    android:id="@+id/n4_details_play"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                    android:layout_marginTop="@dimen/n4_details_play_margin_top"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/n4_details_all_options"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/n4_play_row_height"
+                    android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                    android:background="@drawable/n4_bg_play_row"
+                    android:gravity="center"
+                    android:textAppearance="@style/TextAppearance.NetMirror4.PlayRow"
+                    android:visibility="gone"
+                    tools:text="All 12 Watch Options"
+                    tools:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/n4_details_not_streaming"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                    android:textAppearance="@style/TextAppearance.NetMirror4.Overview"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/n4_details_streaming_credit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                    android:layout_marginTop="@dimen/n4_space_s"
+                    android:gravity="end"
+                    android:text="@string/n4_streaming_credit"
+                    android:textAppearance="@style/TextAppearance.NetMirror4.Credit"
+                    android:visibility="gone" />
+
+                <!-- Seasons (shows only) -->
+                <TextView
+                    android:id="@+id/n4_details_seasons_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                    android:layout_marginTop="@dimen/n4_discover_section_gap"
+                    android:text="@string/n4_details_seasons_title"
+                    android:textAppearance="@style/TextAppearance.NetMirror4.RailTitle"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:id="@+id/n4_details_seasons"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                    android:layout_marginTop="@dimen/n4_discover_header_gap"
+                    android:orientation="vertical" />
+
+                <include
+                    android:id="@+id/n4_details_related"
+                    layout="@layout/n4_layout_rail" />
+
+                <include
+                    android:id="@+id/n4_details_recommended"
+                    layout="@layout/n4_layout_rail" />
+
+                <include
+                    android:id="@+id/n4_details_more"
+                    layout="@layout/n4_layout_rail" />
+
+                <!-- Cast & crew (rows added in code) -->
+                <TextView
+                    android:id="@+id/n4_details_cast_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                    android:layout_marginTop="@dimen/n4_discover_section_gap"
+                    android:text="@string/n4_details_cast_crew"
+                    android:textAppearance="@style/TextAppearance.NetMirror4.RailTitle"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:id="@+id/n4_details_cast"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/n4_details_feedback_prompt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                    android:layout_marginTop="@dimen/n4_discover_section_gap"
+                    android:gravity="center"
+                    android:text="@string/n4_details_feedback_prompt"
+                    android:textAppearance="@style/TextAppearance.NetMirror4.Overview" />
+
+                <TextView
+                    android:id="@+id/n4_details_feedback"
+                    style="@style/Widget.NetMirror4.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                    android:layout_marginTop="@dimen/n4_space_xl"
+                    android:text="@string/n4_settings_send_feedback" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <!-- Loading spinner / error with Retry, over the page until the details arrive -->
+        <LinearLayout
+            android:id="@+id/n4_details_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="@dimen/n4_status_padding">
+
+            <ProgressBar
+                android:id="@+id/n4_details_progress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:indeterminateTint="@color/n4_accent" />
+
+            <TextView
+                android:id="@+id/n4_details_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/n4_error_load"
+                android:textAppearance="@style/TextAppearance.NetMirror4.Empty"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/n4_details_retry"
+                style="@style/Widget.NetMirror4.Button.Secondary"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="@dimen/n4_space_l"
+                android:minWidth="@dimen/n4_intro_button_width"
+                android:text="@string/n4_action_retry"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- Back (left) and Share (right) stay put while the page scrolls under them -->
+        <LinearLayout
+            android:id="@+id/n4_details_top_bar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/n4_details_top_bar_height"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/n4_screen_margin">
+
+            <ImageButton
+                android:id="@+id/n4_details_close"
+                style="@style/Widget.NetMirror4.CircleIconButton"
+                android:contentDescription="@string/n4_action_back"
+                android:src="@drawable/n4_ic_back" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/n4_details_share"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/n4_share_pill_height"
+                android:layout_marginStart="@dimen/n4_space_m"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:background="@drawable/n4_bg_share_pill"
+                android:drawablePadding="@dimen/n4_share_icon_gap"
+                android:fontFamily="@font/n4_poppins_semibold"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/n4_share_pill_padding"
+                android:text="@string/n4_details_share"
+                android:textColor="@color/n4_share_pill_text"
+                android:textSize="@dimen/n4_text_share"
+                app:drawableStartCompat="@drawable/n4_ic_share" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

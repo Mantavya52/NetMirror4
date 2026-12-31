@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "All Options to Play" bottom sheet: light panel listing every service and offer type. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/n4_bg_sheet"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_sheet_header_height"
+        android:paddingStart="@dimen/n4_space_s"
+        android:paddingEnd="@dimen/n4_screen_margin">
+
+        <ImageButton
+            android:id="@+id/n4_sheet_close"
+            android:layout_width="@dimen/n4_toolbar_icon_button"
+            android:layout_height="@dimen/n4_toolbar_icon_button"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/n4_action_back"
+            android:scaleType="center"
+            android:src="@drawable/n4_ic_back_dark" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_toEndOf="@id/n4_sheet_close"
+            android:fontFamily="@font/n4_poppins_regular"
+            android:text="@string/n4_details_all_options_title"
+            android:textColor="@color/n4_sheet_text"
+            android:textSize="@dimen/n4_text_sheet_title" />
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_divider_height"
+        android:background="@color/n4_sheet_divider" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/n4_sheet_rows"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/n4_space_l">
+
+            <TextView
+                android:id="@+id/n4_sheet_credit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/n4_space_l"
+                android:gravity="center"
+                android:text="@string/n4_streaming_credit"
+                android:textColor="@color/n4_sheet_text_secondary"
+                android:textSize="@dimen/n4_text_credit" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

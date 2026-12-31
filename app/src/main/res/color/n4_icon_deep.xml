@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Darker logo colours, for icons on light surfaces or under white marks (24 x 24 icons). -->
+<gradient xmlns:android="http://schemas.android.com/apk/res/android"
+    android:endX="21"
+    android:endY="22"
+    android:startX="3"
+    android:startY="2"
+    android:type="linear">
+    <item android:color="#E5127F" android:offset="0" />
+    <item android:color="#B00AA0" android:offset="0.5" />
+    <item android:color="#7001CB" android:offset="1" />
+</gradient>

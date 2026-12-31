@@ -1,0 +1,16 @@
+<!-- Tablet. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/n4_icon_warm"
+        android:pathData="M3.5,4h17a2.5,2.5 0,0 1,2.5 2.5v11a2.5,2.5 0,0 1,-2.5 2.5h-17a2.5,2.5 0,0 1,-2.5 -2.5v-11a2.5,2.5 0,0 1,2.5 -2.5z" />
+    <path
+        android:fillColor="@color/n4_icon_screen"
+        android:pathData="M4.5,6.2h13.5v11.6h-13.5z" />
+    <path
+        android:fillColor="@color/n4_white"
+        android:pathData="M9.3,9.1v5.8l4.8,-2.9zM20.5,11a1,1 0,1 0,0 2a1,1 0,1 0,0 -2z" />
+</vector>

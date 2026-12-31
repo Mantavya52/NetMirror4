@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One movie idea: big icon and one line about the story. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/n4_bg_welcome_idea">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="@dimen/n4_space_l"
+        tools:ignore="UseCompoundDrawables">
+
+        <ImageView
+            android:id="@+id/n4_swipe_icon"
+            android:layout_width="@dimen/n4_welcome_idea_icon_box"
+            android:layout_height="@dimen/n4_welcome_idea_icon_box"
+            android:background="@drawable/n4_bg_welcome_icon"
+            android:importantForAccessibility="no"
+            android:padding="@dimen/n4_space_l"
+            tools:src="@drawable/n4_ic_welcome_rocket" />
+
+        <TextView
+            android:id="@+id/n4_swipe_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/n4_space_l"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.NetMirror4.WelcomeTitle"
+            android:textSize="@dimen/n4_text_welcome_idea"
+            tools:text="A crew lost in deep space" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/n4_swipe_yes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:layout_margin="@dimen/n4_space_l"
+        android:alpha="0"
+        android:background="@drawable/n4_bg_welcome_stamp"
+        android:fontFamily="@font/n4_poppins_bold"
+        android:importantForAccessibility="no"
+        android:paddingStart="@dimen/n4_space_m"
+        android:paddingTop="@dimen/n4_space_xs"
+        android:paddingEnd="@dimen/n4_space_m"
+        android:paddingBottom="@dimen/n4_space_xs"
+        android:text="@string/n4_welcome_swipe_yes"
+        android:textColor="@color/n4_accent"
+        android:textSize="@dimen/n4_text_welcome_title" />
+
+    <TextView
+        android:id="@+id/n4_swipe_no"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_margin="@dimen/n4_space_l"
+        android:alpha="0"
+        android:background="@drawable/n4_bg_welcome_stamp"
+        android:fontFamily="@font/n4_poppins_bold"
+        android:importantForAccessibility="no"
+        android:paddingStart="@dimen/n4_space_m"
+        android:paddingTop="@dimen/n4_space_xs"
+        android:paddingEnd="@dimen/n4_space_m"
+        android:paddingBottom="@dimen/n4_space_xs"
+        android:text="@string/n4_welcome_swipe_no"
+        android:textColor="@color/n4_dislike"
+        android:textSize="@dimen/n4_text_welcome_title" />
+</FrameLayout>

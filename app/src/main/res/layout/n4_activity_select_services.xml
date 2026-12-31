@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding step 3 (also reused later for "Edit Services"): pick streaming services. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/n4_services_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.services.N4SelectServicesActivity">
+
+    <include
+        android:id="@+id/n4_toolbar"
+        layout="@layout/n4_layout_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_toolbar_height"
+        android:layout_alignParentTop="true" />
+
+    <!-- Description, link, section headers and cards all scroll together under the toolbar. -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/n4_services_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/n4_services_done"
+        android:layout_below="@id/n4_toolbar"
+        android:layout_marginBottom="@dimen/n4_space_m"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:paddingStart="@dimen/n4_screen_margin"
+        android:paddingEnd="@dimen/n4_screen_margin"
+        android:paddingBottom="@dimen/n4_space_m"
+        tools:listitem="@layout/n4_item_selectable_row" />
+
+    <TextView
+        android:id="@+id/n4_services_done"
+        style="@style/Widget.NetMirror4.Button.Primary.Onboarding"
+        tools:text="@string/n4_welcome_continue" />
+</RelativeLayout>

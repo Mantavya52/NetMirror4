@@ -1,0 +1,13 @@
+<!-- Check next to the current "Sort By" option. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="18dp"
+    android:height="18dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M4.5,12.5L9.5,17.5L19.5,6.5"
+        android:strokeWidth="3.2"
+        android:strokeColor="@color/n4_icon_warm"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

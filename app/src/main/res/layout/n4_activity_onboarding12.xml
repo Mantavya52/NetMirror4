@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding screen 12 of 16 (movie ideas to swipe): the page, with the button below it. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/n4_onboarding_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.onboarding.N4Onboarding12Activity">
+
+    <TextView
+        android:id="@+id/n4_onboarding_button"
+        style="@style/Widget.NetMirror4.Button.Primary.Onboarding"
+        android:text="@string/n4_welcome_continue" />
+
+    <LinearLayout
+        android:id="@+id/n4_onboarding_page"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/n4_onboarding_button"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="@dimen/n4_space_xl"
+        android:layout_marginBottom="@dimen/n4_space_m"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/n4_welcome_margin"
+        android:paddingEnd="@dimen/n4_welcome_margin"
+        android:paddingBottom="@dimen/n4_space_m">
+
+        <TextView
+            android:id="@+id/n4_welcome_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/n4_space_m"
+            android:accessibilityHeading="true"
+            android:gravity="start"
+            android:textAppearance="@style/TextAppearance.NetMirror4.WelcomeTitle"
+            tools:targetApi="28"
+            android:text="@string/n4_welcome_swipe_title" />
+
+        <TextView
+            android:id="@+id/n4_welcome_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/n4_space_s"
+            android:gravity="start"
+            android:textAppearance="@style/TextAppearance.NetMirror4.IntroBody"
+            android:text="@string/n4_welcome_swipe_body" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/n4_swipe_deck"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/n4_space_l"
+            android:layout_marginBottom="@dimen/n4_space_l"
+            android:layout_weight="1"
+            android:clipChildren="false">
+
+            <include
+                android:id="@+id/n4_swipe_card_back"
+                layout="@layout/n4_item_onboarding_swipe"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintDimensionRatio="2:3"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <include
+                android:id="@+id/n4_swipe_card_front"
+                layout="@layout/n4_item_onboarding_swipe"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintDimensionRatio="2:3"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/n4_swipe_button_no"
+                android:layout_width="@dimen/n4_swipe_button_size"
+                android:layout_height="@dimen/n4_swipe_button_size"
+                android:background="@drawable/n4_bg_action_circle"
+                android:contentDescription="@string/n4_cd_dislike"
+                android:gravity="center"
+                android:text="@string/n4_party_dislike"
+                android:textSize="@dimen/n4_text_swipe_button" />
+
+            <TextView
+                android:id="@+id/n4_swipe_liked"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:minWidth="@dimen/n4_intro_button_width"
+                android:textAppearance="@style/TextAppearance.NetMirror4.RowTitle.Bold"
+                tools:text="Liked: 2" />
+
+            <TextView
+                android:id="@+id/n4_swipe_button_yes"
+                android:layout_width="@dimen/n4_swipe_button_size"
+                android:layout_height="@dimen/n4_swipe_button_size"
+                android:background="@drawable/n4_bg_action_circle"
+                android:contentDescription="@string/n4_cd_like"
+                android:gravity="center"
+                android:text="@string/n4_party_like"
+                android:textSize="@dimen/n4_text_swipe_button" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

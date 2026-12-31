@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Who's watching?": the players, each removable, and a field to add a friend. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/n4_dialog_padding"
+    android:paddingTop="@dimen/n4_space_m"
+    android:paddingEnd="@dimen/n4_dialog_padding">
+
+    <LinearLayout
+        android:id="@+id/n4_players_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/n4_space_m">
+
+        <ImageButton
+            android:id="@+id/n4_players_add"
+            style="@style/Widget.NetMirror4.CircleIconButton"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:contentDescription="@string/n4_party_add_player"
+            android:src="@drawable/n4_ic_plus" />
+
+        <EditText
+            android:id="@+id/n4_players_name"
+            style="@style/Widget.NetMirror4.LineInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="@dimen/n4_space_m"
+            android:layout_toStartOf="@id/n4_players_add"
+            android:hint="@string/n4_party_player_hint"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:inputType="textPersonName|textCapWords"
+            android:maxLength="20" />
+    </RelativeLayout>
+</LinearLayout>

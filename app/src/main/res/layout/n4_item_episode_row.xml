@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- An episode: seen check, "1. Pilot", air date and a short summary. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/n4_episode_row_min_height"
+    android:paddingStart="@dimen/n4_screen_margin"
+    android:paddingTop="@dimen/n4_space_m"
+    android:paddingEnd="@dimen/n4_screen_margin"
+    android:paddingBottom="@dimen/n4_space_m">
+
+    <ImageButton
+        android:id="@+id/n4_episode_check"
+        android:layout_width="@dimen/n4_episode_check_size"
+        android:layout_height="@dimen/n4_episode_check_size"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:scaleType="fitCenter"
+        android:src="@drawable/n4_ic_circle_outline"
+        tools:ignore="ContentDescription" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="@dimen/n4_space_l"
+        android:layout_toEndOf="@id/n4_episode_check"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/n4_episode_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:fontFamily="@font/n4_poppins_semibold"
+            android:maxLines="2"
+            android:textColor="@color/n4_text_primary"
+            android:textSize="@dimen/n4_text_episode_title"
+            tools:text="1. Pilot" />
+
+        <TextView
+            android:id="@+id/n4_episode_meta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/n4_space_xxs"
+            android:maxLines="1"
+            android:textColor="@color/n4_text_secondary"
+            android:textSize="@dimen/n4_text_episode_meta"
+            tools:text="Aired Dec 2, 2013" />
+
+        <TextView
+            android:id="@+id/n4_episode_overview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/n4_space_xs"
+            android:ellipsize="end"
+            android:maxLines="3"
+            android:textColor="@color/n4_text_tertiary"
+            android:textSize="@dimen/n4_text_episode_meta" />
+    </LinearLayout>
+</RelativeLayout>

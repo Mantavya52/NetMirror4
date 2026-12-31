@@ -1,0 +1,45 @@
+<!--
+    Neon "group of three" artwork on the Search Party card (placeholder for the brand art).
+    Each outline is drawn twice (wide glow + thin bright core) to fake the neon look.
+    Transparent padding is built into the viewport so the card text lines up like the reference.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="90dp"
+    android:height="55dp"
+    android:viewportWidth="235"
+    android:viewportHeight="144">
+    <group
+        android:translateX="29"
+        android:translateY="18">
+
+        <!-- Side people (violet) -->
+        <path
+            android:pathData="M32.7,22.3a17,17 0,1 1,0 34a17,17 0,1 1,0 -34zM6.3,92C6.3,75.5 18.2,62.7 32.7,62.7C47.2,62.7 59,75.5 59,92L59,92.5Q59,98.7 52.8,98.7L12.5,98.7Q6.3,98.7 6.3,92.5ZM146.7,22.3a17,17 0,1 1,0 34a17,17 0,1 1,0 -34zM173.1,92C173.1,75.5 161.2,62.7 146.7,62.7C132.2,62.7 120.4,75.5 120.4,92L120.4,92.5Q120.4,98.7 126.6,98.7L166.9,98.7Q173.1,98.7 173.1,92.5Z"
+            android:strokeWidth="9"
+            android:strokeColor="@color/n4_icon_violet_wide"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M32.7,22.3a17,17 0,1 1,0 34a17,17 0,1 1,0 -34zM6.3,92C6.3,75.5 18.2,62.7 32.7,62.7C47.2,62.7 59,75.5 59,92L59,92.5Q59,98.7 52.8,98.7L12.5,98.7Q6.3,98.7 6.3,92.5ZM146.7,22.3a17,17 0,1 1,0 34a17,17 0,1 1,0 -34zM173.1,92C173.1,75.5 161.2,62.7 146.7,62.7C132.2,62.7 120.4,75.5 120.4,92L120.4,92.5Q120.4,98.7 126.6,98.7L166.9,98.7Q173.1,98.7 173.1,92.5Z"
+            android:strokeWidth="4.5"
+            android:strokeColor="@color/n4_neon_pink_core"
+            android:strokeLineJoin="round" />
+
+        <!-- Centre person (yellow to magenta). The card-coloured fill and outline hide the side people behind it. -->
+        <path
+            android:fillColor="@color/n4_surface_button"
+            android:pathData="M49.7,104C49.7,79.6 67.6,61.3 90.3,61.3C113,61.3 131,79.6 131,104L131,107.7Q131,118.7 120,118.7L60.7,118.7Q49.7,118.7 49.7,107.7Z"
+            android:strokeWidth="16"
+            android:strokeColor="@color/n4_surface_button"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M89.7,3.7a25,25 0,1 1,0 50a25,25 0,1 1,0 -50zM49.7,104C49.7,79.6 67.6,61.3 90.3,61.3C113,61.3 131,79.6 131,104L131,107.7Q131,118.7 120,118.7L60.7,118.7Q49.7,118.7 49.7,107.7Z"
+            android:strokeWidth="10"
+            android:strokeColor="@color/n4_icon_warm_wide"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M89.7,3.7a25,25 0,1 1,0 50a25,25 0,1 1,0 -50zM49.7,104C49.7,79.6 67.6,61.3 90.3,61.3C113,61.3 131,79.6 131,104L131,107.7Q131,118.7 120,118.7L60.7,118.7Q49.7,118.7 49.7,107.7Z"
+            android:strokeWidth="5"
+            android:strokeColor="@color/n4_neon_orange_core"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

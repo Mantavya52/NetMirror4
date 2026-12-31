@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light "Share" pill on the details screen. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#22081118">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/n4_share_pill" />
+            <corners android:radius="@dimen/n4_share_pill_height" />
+        </shape>
+    </item>
+</ripple>

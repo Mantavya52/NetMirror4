@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Full-screen trailer. Back sits beside the video, not on top of it: YouTube doesn't allow
+    anything to cover its player.
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/n4_trailer_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/n4_player_background">
+
+    <ImageButton
+        android:id="@+id/n4_trailer_close"
+        style="@style/Widget.NetMirror4.CircleIconButton"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="@dimen/n4_screen_margin"
+        android:layout_marginTop="@dimen/n4_space_m"
+        android:layout_marginEnd="@dimen/n4_screen_margin"
+        android:contentDescription="@string/n4_action_back"
+        android:src="@drawable/n4_ic_back" />
+
+    <WebView
+        android:id="@+id/n4_trailer_player"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_toEndOf="@id/n4_trailer_close"
+        android:scrollbars="none" />
+
+    <ProgressBar
+        android:id="@+id/n4_trailer_progress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:indeterminateTint="@color/n4_accent" />
+
+    <LinearLayout
+        android:id="@+id/n4_trailer_error"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="@dimen/n4_status_padding"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/n4_trailer_error"
+            android:textAppearance="@style/TextAppearance.NetMirror4.Empty" />
+
+        <TextView
+            android:id="@+id/n4_trailer_open_youtube"
+            style="@style/Widget.NetMirror4.Button.Primary"
+            android:layout_width="wrap_content"
+            android:layout_marginTop="@dimen/n4_space_l"
+            android:minWidth="@dimen/n4_intro_button_width"
+            android:text="@string/n4_trailer_open_youtube" />
+    </LinearLayout>
+</RelativeLayout>

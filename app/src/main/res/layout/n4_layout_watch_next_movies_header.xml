@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Top of the Movies tab: "Your Movies" and To See / Seen It. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/n4_space_xl">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/n4_screen_margin"
+        android:layout_marginTop="@dimen/n4_watch_next_title_margin_top"
+        android:layout_marginEnd="@dimen/n4_screen_margin"
+        android:text="@string/n4_watch_next_your_movies"
+        android:textAppearance="@style/TextAppearance.NetMirror4.RailTitle" />
+
+    <include
+        android:id="@+id/n4_watch_next_movie_tabs"
+        layout="@layout/n4_layout_sub_tabs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/n4_watch_next_sub_tabs_margin_top" />
+</LinearLayout>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A season on a show's details: name, episodes seen, chevron. Opens its episodes. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/n4_season_row_height"
+    android:layout_marginBottom="@dimen/n4_play_row_gap"
+    android:background="@drawable/n4_bg_play_row"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingStart="@dimen/n4_space_l"
+    android:paddingEnd="@dimen/n4_space_l">
+
+    <ImageView
+        android:id="@+id/n4_season_chevron"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:importantForAccessibility="no"
+        android:src="@drawable/n4_ic_chevron_right" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@id/n4_season_chevron"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/n4_season_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:fontFamily="@font/n4_poppins_semibold"
+            android:maxLines="1"
+            android:textColor="@color/n4_text_primary"
+            android:textSize="@dimen/n4_text_season_title"
+            tools:text="Season 1" />
+
+        <TextView
+            android:id="@+id/n4_season_meta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:textColor="@color/n4_text_secondary"
+            android:textSize="@dimen/n4_text_season_meta"
+            tools:text="10 episodes · 3 seen" />
+    </LinearLayout>
+</RelativeLayout>

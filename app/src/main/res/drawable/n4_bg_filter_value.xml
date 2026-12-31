@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pill behind the chosen range in the filter panel. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/n4_card_button" />
+    <corners android:radius="@dimen/n4_radius_l" />
+</shape>

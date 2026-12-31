@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Language picker opened from Settings; the list is the onboarding page. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/n4_language_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.language.N4SelectLanguageActivity">
+
+    <include
+        android:id="@+id/n4_toolbar"
+        layout="@layout/n4_layout_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_toolbar_height" />
+
+    <ScrollView
+        android:id="@+id/n4_language_list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginBottom="@dimen/n4_space_m"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/n4_welcome_margin"
+            android:paddingBottom="@dimen/n4_space_l">
+
+            <TextView
+                android:id="@+id/n4_welcome_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/n4_space_m"
+                android:accessibilityHeading="true"
+                android:gravity="start"
+                android:textAppearance="@style/TextAppearance.NetMirror4.WelcomeTitle"
+                tools:targetApi="28"
+                android:text="@string/n4_welcome_language_title" />
+
+            <TextView
+                android:id="@+id/n4_welcome_body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/n4_space_s"
+                android:gravity="start"
+                android:textAppearance="@style/TextAppearance.NetMirror4.IntroBody"
+                android:text="@string/n4_welcome_language_body" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/n4_welcome_options"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/n4_space_xl"
+                app:chipSpacing="@dimen/n4_welcome_gap" />
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/n4_language_done"
+        style="@style/Widget.NetMirror4.Button.Primary.Onboarding"
+        android:text="@string/n4_action_done" />
+</LinearLayout>

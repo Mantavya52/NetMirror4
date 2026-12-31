@@ -1,0 +1,16 @@
+<!-- Mountains. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/n4_icon_violet"
+        android:pathData="M8,19L15,5L23,19z" />
+    <path
+        android:fillColor="@color/n4_white"
+        android:pathData="M15,5L12.9,9.2L15,10.5L17.4,9.2z" />
+    <path
+        android:fillColor="@color/n4_icon_warm"
+        android:pathData="M1,19L8,9L15,19z" />
+</vector>

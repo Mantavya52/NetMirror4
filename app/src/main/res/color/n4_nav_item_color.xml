@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom navigation tab: magenta when selected, light grey otherwise. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/n4_accent" android:state_selected="true" />
+    <item android:color="@color/n4_nav_inactive" />
+</selector>

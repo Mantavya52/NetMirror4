@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Round avatar with initials, shown until a profile photo loads. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:angle="315"
+        android:endColor="@color/n4_avatar_end"
+        android:startColor="@color/n4_avatar_start" />
+</shape>

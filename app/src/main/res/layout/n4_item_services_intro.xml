@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- First list item on the services screen: explanation + "Add All Your Installed Services" link. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/n4_list_description_margin_top"
+    android:paddingBottom="@dimen/n4_services_link_margin_bottom">
+
+    <TextView
+        style="@style/Widget.NetMirror4.Description"
+        android:text="@string/n4_select_services_description" />
+
+    <TextView
+        android:id="@+id/n4_services_add_installed"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/n4_list_top_gap"
+        android:background="?attr/selectableItemBackground"
+        android:text="@string/n4_select_services_add_installed"
+        android:textAppearance="@style/TextAppearance.NetMirror4.Link" />
+</LinearLayout>

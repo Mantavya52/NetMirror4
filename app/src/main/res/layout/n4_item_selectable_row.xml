@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Selectable card used by both the country list and the services list.
+    Grey card + empty circle normally; magenta border + filled radio button when selected
+    (driven by the view's "selected" state, see bg_selectable_row / selector_radio).
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.NetMirror4.SelectableRow"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/n4_row_gap">
+
+    <!-- Logo slot: a flag image (countries) or a coloured text badge (services). -->
+    <FrameLayout
+        android:id="@+id/n4_row_logo"
+        android:layout_width="@dimen/n4_row_logo_width"
+        android:layout_height="@dimen/n4_row_logo_height"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true">
+
+        <ImageView
+            android:id="@+id/n4_row_flag"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:scaleType="fitXY"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/n4_row_badge"
+            style="@style/Widget.NetMirror4.LogoBadge"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:visibility="gone"
+            tools:text="NETFLIX" />
+    </FrameLayout>
+
+    <ImageView
+        android:id="@+id/n4_row_radio"
+        android:layout_width="@dimen/n4_row_radio_size"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/n4_row_logo"
+        android:layout_alignBottom="@id/n4_row_logo"
+        android:layout_alignParentEnd="true"
+        android:importantForAccessibility="no"
+        android:scaleType="centerInside"
+        android:src="@drawable/n4_selector_radio" />
+
+    <TextView
+        android:id="@+id/n4_row_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/n4_row_logo"
+        android:layout_marginStart="@dimen/n4_row_title_margin_start"
+        android:layout_marginEnd="@dimen/n4_space_l"
+        android:layout_toStartOf="@id/n4_row_radio"
+        android:layout_toEndOf="@id/n4_row_logo"
+        android:gravity="center_vertical"
+        android:minHeight="@dimen/n4_row_logo_height"
+        android:textAppearance="@style/TextAppearance.NetMirror4.RowTitle"
+        tools:text="Australia" />
+
+    <TextView
+        android:id="@+id/n4_row_subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/n4_row_title"
+        android:layout_alignStart="@id/n4_row_title"
+        android:layout_alignEnd="@id/n4_row_title"
+        android:layout_marginTop="@dimen/n4_space_s"
+        android:lineSpacingMultiplier="1.0"
+        android:textAppearance="@style/TextAppearance.NetMirror4.RowSubtitle"
+        android:visibility="gone"
+        tools:text="Over 2,000 shows and movies from services like FOX, CBS, ABC, Crackle, and More. May contain ads." />
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom nav "Watch Next": the TV from the logo, in colour on the open tab. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/n4_ic_nav_watch_next_on" android:state_selected="true" />
+    <item android:drawable="@drawable/n4_ic_nav_watch_next_off" />
+</selector>

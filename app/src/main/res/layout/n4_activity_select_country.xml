@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding step: choose a country. The button stays fixed under the list. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/n4_country_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.country.N4SelectCountryActivity">
+
+    <include
+        android:id="@+id/n4_toolbar"
+        layout="@layout/n4_layout_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_toolbar_height"
+        android:layout_alignParentTop="true" />
+
+    <TextView
+        android:id="@+id/n4_country_description"
+        style="@style/Widget.NetMirror4.Description"
+        android:layout_below="@id/n4_toolbar"
+        android:layout_marginStart="@dimen/n4_screen_margin"
+        android:layout_marginTop="@dimen/n4_list_description_margin_top"
+        android:layout_marginEnd="@dimen/n4_screen_margin"
+        android:text="@string/n4_select_country_description" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/n4_country_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/n4_country_done"
+        android:layout_below="@id/n4_country_description"
+        android:layout_marginBottom="@dimen/n4_space_m"
+        android:layout_marginTop="@dimen/n4_list_top_gap"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:paddingStart="@dimen/n4_screen_margin"
+        android:paddingEnd="@dimen/n4_screen_margin"
+        android:paddingBottom="@dimen/n4_space_m"
+        tools:listitem="@layout/n4_item_selectable_row"/>
+
+    <TextView
+        android:id="@+id/n4_country_done"
+        style="@style/Widget.NetMirror4.Button.Primary.Onboarding"
+        tools:text="@string/n4_welcome_continue" />
+</RelativeLayout>

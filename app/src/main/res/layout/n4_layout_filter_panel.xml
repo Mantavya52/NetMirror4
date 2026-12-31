@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    "Filters" panel: optional Movies / TV choice (Roulette, Search Party), TMDB Rating and
+    Release Year ranges, and the main "Set" button. Driven by N4FilterPanelController.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/n4_bg_filter_panel"
+    android:orientation="vertical"
+    android:visibility="gone">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_panel_header_height">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="@dimen/n4_panel_padding"
+            android:layout_toEndOf="@+id/n4_filter_close"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/n4_filter_title"
+            android:textAppearance="@style/TextAppearance.NetMirror4.PanelTitle" />
+
+        <ImageButton
+            android:id="@id/n4_filter_close"
+            android:layout_width="@dimen/n4_panel_close_size"
+            android:layout_height="@dimen/n4_panel_close_size"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="@dimen/n4_space_xs"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/n4_action_back"
+            android:padding="@dimen/n4_panel_close_padding"
+            android:scaleType="fitCenter"
+            android:src="@drawable/n4_ic_panel_back" />
+    </RelativeLayout>
+
+    <View style="@style/Widget.NetMirror4.Divider" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/n4_panel_padding">
+
+        <LinearLayout
+            android:id="@+id/n4_filter_type_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/n4_filter_block_gap"
+            android:background="@drawable/n4_bg_type_group"
+            android:orientation="horizontal"
+            android:padding="@dimen/n4_space_xs"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/n4_filter_type_all"
+                style="@style/Widget.NetMirror4.TypeOption"
+                android:text="@string/n4_filter_type_all" />
+
+            <TextView
+                android:id="@+id/n4_filter_type_movies"
+                style="@style/Widget.NetMirror4.TypeOption"
+                android:text="@string/n4_filter_type_movies" />
+
+            <TextView
+                android:id="@+id/n4_filter_type_tv"
+                style="@style/Widget.NetMirror4.TypeOption"
+                android:text="@string/n4_filter_type_tv" />
+        </LinearLayout>
+
+        <!-- TMDB Rating -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/n4_filter_score_value"
+                style="@style/Widget.NetMirror4.FilterValue"
+                android:layout_alignParentEnd="true"
+                tools:text="2.3 – 10.0" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/n4_space_m"
+                android:layout_toStartOf="@id/n4_filter_score_value"
+                android:text="@string/n4_filter_score"
+                android:textAppearance="@style/TextAppearance.NetMirror4.FilterLabel" />
+        </RelativeLayout>
+
+        <com.google.android.material.slider.RangeSlider
+            android:id="@+id/n4_filter_score_slider"
+            style="@style/Widget.NetMirror4.RangeSlider"
+            android:contentDescription="@string/n4_filter_score"
+            android:stepSize="1" />
+
+        <!-- Release Year -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/n4_space_m">
+
+            <TextView
+                android:id="@+id/n4_filter_year_value"
+                style="@style/Widget.NetMirror4.FilterValue"
+                android:layout_alignParentEnd="true"
+                tools:text="1931 – 2027" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/n4_space_m"
+                android:layout_toStartOf="@id/n4_filter_year_value"
+                android:text="@string/n4_filter_year"
+                android:textAppearance="@style/TextAppearance.NetMirror4.FilterLabel" />
+        </RelativeLayout>
+
+        <com.google.android.material.slider.RangeSlider
+            android:id="@+id/n4_filter_year_slider"
+            style="@style/Widget.NetMirror4.RangeSlider"
+            android:contentDescription="@string/n4_filter_year"
+            android:stepSize="1" />
+
+        <TextView
+            android:id="@+id/n4_filter_set"
+            style="@style/Widget.NetMirror4.Button.Primary"
+            android:layout_width="match_parent"
+            android:layout_marginTop="@dimen/n4_space_l"
+            android:text="@string/n4_action_set" />
+    </LinearLayout>
+</LinearLayout>

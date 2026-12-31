@@ -1,0 +1,121 @@
+<resources>
+    <string name="n4_app_name" translatable="false">Movies &amp; TV: Streaming Guide</string>
+
+    <!-- Common -->
+    <string name="n4_action_done">Done</string>
+    <string name="n4_cd_selected">Selected</string>
+    <string name="n4_cd_not_selected">Not selected</string>
+
+    <!-- Splash -->
+    <string name="n4_splash_tagline" translatable="false">STREAMING GUIDE</string>
+
+    <!-- Onboarding intro -->
+    <string name="n4_intro_services_title">One app.\nEvery service.</string>
+    <string name="n4_intro_services_body">Browse, search, and play TV &amp; Movies from Netflix, Hulu, HBO, Amazon Prime and 50 others.</string>
+    <string name="n4_intro_services_points_1">All your services in one place</string>
+    <string name="n4_intro_services_points_2">Search once, not in every app</string>
+    <string name="n4_intro_services_points_3">Free and paid services together</string>
+    <string-array name="n4_intro_services_points" translatable="false">
+        <item>@string/n4_intro_services_points_1</item>
+        <item>@string/n4_intro_services_points_2</item>
+        <item>@string/n4_intro_services_points_3</item>
+    </string-array>
+    <string name="n4_intro_search_title">Know where to watch everything.</string>
+    <string name="n4_intro_search_body">How do you like to watch?</string>
+    <string name="n4_intro_track_title">Keep track of your shows &amp; movies.</string>
+    <string name="n4_intro_track_body">Queue up all the TV and movies you want to see and never worry about what to watch again!</string>
+    <string name="n4_intro_track_points_1">Mark the episodes you have seen</string>
+    <string name="n4_intro_track_points_2">Get an alert for new episodes</string>
+    <string name="n4_intro_track_points_3">Always know what to watch next</string>
+    <string-array name="n4_intro_track_points" translatable="false">
+        <item>@string/n4_intro_track_points_1</item>
+        <item>@string/n4_intro_track_points_2</item>
+        <item>@string/n4_intro_track_points_3</item>
+    </string-array>
+    <string name="n4_intro_recommend_title">Recommendations, ratings &amp; more!</string>
+    <string name="n4_intro_recommend_body">What makes you press play?</string>
+    <string-array name="n4_intro_ways" translatable="false">
+        <item>@string/n4_offer_subscription</item>
+        <item>@string/n4_offer_free</item>
+        <item>@string/n4_offer_rent</item>
+        <item>@string/n4_offer_buy</item>
+    </string-array>
+    <string name="n4_intro_reasons_1">A high rating</string>
+    <string name="n4_intro_reasons_2">A great trailer</string>
+    <string name="n4_intro_reasons_3">My favorite actors</string>
+    <string name="n4_intro_reasons_4">A friend\'s tip</string>
+    <string-array name="n4_intro_reasons" translatable="false">
+        <item>@string/n4_intro_reasons_1</item>
+        <item>@string/n4_intro_reasons_2</item>
+        <item>@string/n4_intro_reasons_3</item>
+        <item>@string/n4_intro_reasons_4</item>
+    </string-array>
+
+    <!-- Watch Next empty state art -->
+    <string name="n4_art_track_show" translatable="false">Rick &amp; Morty</string>
+    <string name="n4_art_track_show_soon" translatable="false">Stranger Things</string>
+    <string name="n4_art_track_status">New Episode!</string>
+    <string name="n4_rating_badge" translatable="false">TMDB</string>
+
+    <!-- Select country -->
+    <string name="n4_select_country_title">Select Country</string>
+    <string name="n4_select_country_description">Movies &amp; TV will show you services and content available in that country.</string>
+
+    <!-- Selected services -->
+    <string name="n4_select_services_title">Selected Services</string>
+    <string name="n4_select_services_description">Movies &amp; TV will show you movies and TV from all of the ones you choose.</string>
+    <string name="n4_select_services_add_installed"><u>+ Add All Your Installed Services</u></string>
+    <string name="n4_select_services_add_all">Add All</string>
+    <string name="n4_select_services_installed_added">Your installed services are selected</string>
+    <string name="n4_select_services_none_installed">No streaming apps found on this phone</string>
+    <string name="n4_section_popular">Popular</string>
+    <string name="n4_section_free">Free</string>
+    <string name="n4_section_subscription">Subscription</string>
+    <string name="n4_section_tv_everywhere">TV Everywhere</string>
+
+    <!-- Bottom navigation -->
+    <string name="n4_nav_discover">Discover</string>
+    <string name="n4_nav_watch_next">Watch Next</string>
+    <string name="n4_nav_settings">Settings</string>
+
+    <!-- Discover -->
+    <string name="n4_discover_search_hint">Search Movies, TV Shows, People</string>
+    <string name="n4_discover_browse_services">Browse Your Services</string>
+    <string name="n4_discover_edit">Edit</string>
+    <string name="n4_discover_link_movies">Movies</string>
+    <string name="n4_discover_link_tv">TV Shows</string>
+    <string name="n4_discover_link_recent">Recently Added to Services</string>
+    <string name="n4_discover_view_all">View All</string>
+    <string name="n4_discover_popular_people">Popular Actors &amp; Directors</string>
+    <string name="n4_discover_browse_by_service">Browse by Service</string>
+    <string name="n4_discover_featured_collections">Featured Collections</string>
+
+    <string name="n4_rail_popular_movies">Popular Movies</string>
+    <string name="n4_rail_new_tv_shows">New TV Shows</string>
+    <string name="n4_rail_trending_tv_shows">Trending TV Shows</string>
+    <string name="n4_rail_new_movies">New Movies</string>
+    <string name="n4_rail_popular_tv_shows">Popular TV Shows</string>
+    <string name="n4_rail_trending_movies">Trending Movies</string>
+    <string name="n4_rail_oscar_nominees">2025 Oscar Nominees</string>
+    <string name="n4_rail_drama">Drama Movies &amp; Shows</string>
+    <string name="n4_rail_comedy">Comedy Movies &amp; Shows</string>
+
+    <string name="n4_promo_group_title">Watching with a group?</string>
+    <string name="n4_promo_group_body">Get matched with something everyone wants to see.</string>
+    <string name="n4_promo_group_button">Search Party</string>
+    <string name="n4_promo_roulette_title">Still Looking?</string>
+    <string name="n4_promo_roulette_body">Let chaos take control with Movies &amp; TV Roulette</string>
+    <string name="n4_promo_roulette_button">Movies &amp; TV Roulette</string>
+
+    <!-- Browse by Service -->
+    <string name="n4_showcase_title_free">Best of What\'s Free</string>
+    <string name="n4_showcase_title_service">Best Of %1$s</string>
+
+    <!-- Poster cards -->
+    <string name="n4_poster_tv_badge">TV</string>
+    <string name="n4_poster_no_rating" translatable="false">- -</string>
+    <string name="n4_cd_poster">%1$s, TMDB rating %2$s</string>
+    <string name="n4_cd_more_options">More options</string>
+    <string name="n4_cd_country_flag">Country</string>
+    <string name="n4_cd_selected_country">Selected country: %1$s</string>
+</resources>

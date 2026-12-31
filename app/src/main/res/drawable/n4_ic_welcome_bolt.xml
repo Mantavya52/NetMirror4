@@ -1,0 +1,10 @@
+<!-- Lightning bolt. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/n4_icon_warm"
+        android:pathData="M13,2L5,14h6l-1,8L19,9.5h-6.5z" />
+</vector>

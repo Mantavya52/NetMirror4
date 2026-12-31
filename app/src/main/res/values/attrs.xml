@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Glowing dashed outline used in the onboarding / empty-state artwork. -->
+    <declare-styleable name="N4NeonDashedView">
+        <attr name="n4NeonColor" format="color" />
+        <attr name="n4NeonStrokeWidth" format="dimension" />
+        <attr name="n4NeonDashLength" format="dimension" />
+        <attr name="n4NeonGapLength" format="dimension" />
+        <attr name="n4NeonGlowRadius" format="dimension" />
+        <attr name="n4NeonCornerRadius" format="dimension" />
+        <attr name="n4NeonShape" format="enum">
+            <!-- Full rounded rectangle -->
+            <enum name="rect" value="0" />
+            <!-- Down the left edge, then along the bottom to the right -->
+            <enum name="cornerLeft" value="1" />
+            <!-- Down the right edge, then along the bottom to the left -->
+            <enum name="cornerRight" value="2" />
+        </attr>
+    </declare-styleable>
+</resources>

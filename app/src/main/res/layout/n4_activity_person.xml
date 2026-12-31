@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- An actor's or director's page: photo, name, role, birth, biography, and their titles. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/n4_person_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/n4_person_toolbar"
+        layout="@layout/n4_layout_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_toolbar_height" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/n4_person_scroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingBottom="@dimen/n4_details_bottom_space">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="@dimen/n4_screen_margin"
+                    android:paddingTop="@dimen/n4_space_l">
+
+                    <TextView
+                        android:id="@+id/n4_person_initials"
+                        android:layout_width="@dimen/n4_person_photo_size"
+                        android:layout_height="@dimen/n4_person_photo_size"
+                        android:layout_alignParentStart="true"
+                        android:layout_alignParentTop="true"
+                        android:background="@drawable/n4_bg_avatar_placeholder"
+                        android:fontFamily="@font/n4_poppins_semibold"
+                        android:gravity="center"
+                        android:importantForAccessibility="no"
+                        android:textColor="@color/n4_text_primary"
+                        android:textSize="@dimen/n4_text_person_initials_large"
+                        tools:text="TC" />
+
+                    <ImageView
+                        android:id="@+id/n4_person_photo"
+                        android:layout_width="@dimen/n4_person_photo_size"
+                        android:layout_height="@dimen/n4_person_photo_size"
+                        android:layout_alignParentStart="true"
+                        android:layout_alignParentTop="true"
+                        android:importantForAccessibility="no"
+                        android:scaleType="centerCrop" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_alignTop="@id/n4_person_photo"
+                        android:layout_alignBottom="@id/n4_person_photo"
+                        android:layout_marginStart="@dimen/n4_space_xl"
+                        android:layout_toEndOf="@id/n4_person_photo"
+                        android:gravity="center_vertical"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/n4_person_name"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/n4_poppins_semibold"
+                            android:maxLines="3"
+                            android:textColor="@color/n4_text_primary"
+                            android:textSize="@dimen/n4_text_person_title"
+                            tools:text="Tom Cruise" />
+
+                        <TextView
+                            android:id="@+id/n4_person_department"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/n4_space_xs"
+                            android:textAppearance="@style/TextAppearance.NetMirror4.DetailsInfo"
+                            tools:text="Acting" />
+
+                        <TextView
+                            android:id="@+id/n4_person_born"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/n4_space_xs"
+                            android:textAppearance="@style/TextAppearance.NetMirror4.Overview"
+                            tools:text="Born Jul 3, 1962 in Syracuse, New York, USA" />
+                    </LinearLayout>
+                </RelativeLayout>
+
+                <TextView
+                    android:id="@+id/n4_person_bio"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/n4_screen_margin"
+                    android:layout_marginTop="@dimen/n4_space_xl"
+                    android:ellipsize="end"
+                    android:lineSpacingMultiplier="1.0"
+                    android:maxLines="5"
+                    android:textAppearance="@style/TextAppearance.NetMirror4.Overview" />
+
+                <TextView
+                    android:id="@+id/n4_person_bio_toggle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/n4_screen_margin"
+                    android:layout_marginTop="@dimen/n4_space_s"
+                    android:background="?attr/selectableItemBackground"
+                    android:paddingVertical="@dimen/n4_space_xs"
+                    android:text="@string/n4_person_read_more"
+                    android:textAppearance="@style/TextAppearance.NetMirror4.ViewAll"
+                    android:visibility="gone" />
+
+                <include
+                    android:id="@+id/n4_person_known_for"
+                    layout="@layout/n4_layout_rail" />
+
+                <include
+                    android:id="@+id/n4_person_movies"
+                    layout="@layout/n4_layout_rail" />
+
+                <include
+                    android:id="@+id/n4_person_shows"
+                    layout="@layout/n4_layout_rail" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <LinearLayout
+            android:id="@+id/n4_person_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="@dimen/n4_status_padding">
+
+            <ProgressBar
+                android:id="@+id/n4_person_progress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:indeterminateTint="@color/n4_accent" />
+
+            <TextView
+                android:id="@+id/n4_person_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/n4_error_load"
+                android:textAppearance="@style/TextAppearance.NetMirror4.Empty"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/n4_person_retry"
+                style="@style/Widget.NetMirror4.Button.Secondary"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="@dimen/n4_space_l"
+                android:minWidth="@dimen/n4_intro_button_width"
+                android:text="@string/n4_action_retry"
+                android:visibility="gone" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

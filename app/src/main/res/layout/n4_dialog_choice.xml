@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notification choice: small centered title on a dark panel, then stacked grey buttons. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/n4_bg_panel"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/n4_choice_padding"
+    android:paddingTop="@dimen/n4_space_m"
+    android:paddingEnd="@dimen/n4_choice_padding"
+    android:paddingBottom="@dimen/n4_choice_padding">
+
+    <TextView
+        android:id="@+id/n4_choice_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="@color/n4_text_secondary"
+        android:textSize="@dimen/n4_text_choice_title"
+        tools:text="New Episode Notifications" />
+
+    <LinearLayout
+        android:id="@+id/n4_choice_options"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" />
+</LinearLayout>

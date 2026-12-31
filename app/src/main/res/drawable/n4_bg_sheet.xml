@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "All Options to Play" bottom sheet: light grey with rounded top corners. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/n4_sheet" />
+    <corners
+        android:topLeftRadius="@dimen/n4_sheet_radius"
+        android:topRightRadius="@dimen/n4_sheet_radius" />
+</shape>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- See-through button on the Search Party card. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#33FFFFFF">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/n4_translucent_button" />
+            <corners android:radius="@dimen/n4_button_radius" />
+        </shape>
+    </item>
+</ripple>

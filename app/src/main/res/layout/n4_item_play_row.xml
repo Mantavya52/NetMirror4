@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Play On Tubi (Free)" row: service badge, label, and the offer type on the right. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/n4_play_row_height"
+    android:layout_marginBottom="@dimen/n4_play_row_gap"
+    android:background="@drawable/n4_bg_play_row"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingStart="@dimen/n4_space_s"
+    android:paddingEnd="@dimen/n4_space_l">
+
+    <TextView
+        android:id="@+id/n4_play_logo"
+        style="@style/Widget.NetMirror4.LogoBadge"
+        android:layout_width="@dimen/n4_play_logo_width"
+        android:layout_height="@dimen/n4_play_logo_height"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:importantForAccessibility="no"
+        tools:text="tubi" />
+
+    <TextView
+        android:id="@+id/n4_play_offer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/n4_space_s"
+        android:maxLines="1"
+        android:textAppearance="@style/TextAppearance.NetMirror4.PlayOffer"
+        tools:text="Free" />
+
+    <TextView
+        android:id="@+id/n4_play_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/n4_space_xl"
+        android:layout_toStartOf="@id/n4_play_offer"
+        android:layout_toEndOf="@id/n4_play_logo"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textAppearance="@style/TextAppearance.NetMirror4.PlayRow"
+        tools:text="Play On Tubi (Free)" />
+</RelativeLayout>

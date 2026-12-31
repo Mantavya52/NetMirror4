@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Half-width answer with the icon beside the title. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.NetMirror4.WelcomeOption"
+    tools:ignore="UseCompoundDrawables"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/n4_space_m"
+    android:paddingTop="@dimen/n4_welcome_card_padding"
+    android:paddingEnd="@dimen/n4_space_s"
+    android:paddingBottom="@dimen/n4_welcome_card_padding">
+
+    <ImageView
+        android:id="@+id/n4_welcome_option_icon"
+        android:layout_width="@dimen/n4_welcome_icon"
+        android:layout_height="@dimen/n4_welcome_icon"
+        android:importantForAccessibility="no"
+        tools:src="@drawable/n4_ic_welcome_fire" />
+
+    <TextView
+        android:id="@+id/n4_welcome_option_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/n4_space_m"
+        android:layout_weight="1"
+        android:textAppearance="@style/TextAppearance.NetMirror4.RowTitle"
+        tools:text="Action" />
+</LinearLayout>

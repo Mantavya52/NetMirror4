@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark label shown on a card while it is dragged. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/n4_tv_badge" />
+    <corners android:radius="@dimen/n4_radius_l" />
+</shape>

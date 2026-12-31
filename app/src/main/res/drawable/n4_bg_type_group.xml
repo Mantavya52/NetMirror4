@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Track behind the Movies &amp; TV / Movies / TV choice. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/n4_background" />
+    <corners android:radius="@dimen/n4_filter_type_group_radius" />
+</shape>

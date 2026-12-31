@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Send Feedback: name and email rows (label left, underlined field right), a feedback box,
+    a hint while something is missing, and Submit (dim until the form is complete).
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/n4_feedback_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/n4_feedback_toolbar"
+        layout="@layout/n4_layout_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/n4_toolbar_height" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/n4_screen_margin"
+            android:paddingBottom="@dimen/n4_list_bottom_space">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/n4_feedback_row_height">
+
+                <TextView
+                    android:id="@+id/n4_feedback_name_label"
+                    style="@style/Widget.NetMirror4.FeedbackLabel"
+                    android:labelFor="@+id/n4_feedback_name"
+                    android:text="@string/n4_feedback_full_name" />
+
+                <EditText
+                    android:id="@+id/n4_feedback_name"
+                    style="@style/Widget.NetMirror4.LineInput"
+                    android:autofillHints="name"
+                    android:importantForAutofill="yes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/n4_feedback_name_label"
+                    android:imeOptions="actionNext"
+                    android:inputType="textPersonName|textCapWords"
+                    android:maxLength="80" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/n4_feedback_row_height">
+
+                <TextView
+                    android:id="@+id/n4_feedback_email_label"
+                    style="@style/Widget.NetMirror4.FeedbackLabel"
+                    android:labelFor="@+id/n4_feedback_email"
+                    android:text="@string/n4_feedback_email" />
+
+                <EditText
+                    android:id="@+id/n4_feedback_email"
+                    style="@style/Widget.NetMirror4.LineInput"
+                    android:autofillHints="emailAddress"
+                    android:importantForAutofill="yes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/n4_feedback_email_label"
+                    android:imeOptions="actionNext"
+                    android:inputType="textEmailAddress"
+                    android:maxLength="120" />
+            </RelativeLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/n4_feedback_text"
+                android:text="@string/n4_feedback_body"
+                android:textColor="@color/n4_text_primary"
+                android:textSize="@dimen/n4_text_feedback_label" />
+
+            <EditText
+                android:id="@+id/n4_feedback_text"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/n4_feedback_box_height"
+                android:layout_marginTop="@dimen/n4_space_m"
+                android:background="@drawable/n4_bg_feedback_box"
+                android:gravity="top|start"
+                android:importantForAutofill="no"
+                android:inputType="textMultiLine|textCapSentences"
+                android:maxLength="2000"
+                android:padding="@dimen/n4_space_m"
+                android:textColor="@color/n4_text_primary"
+                android:textSize="@dimen/n4_text_feedback_input" />
+
+            <TextView
+                android:id="@+id/n4_feedback_helper"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/n4_feedback_helper_margin_top"
+                android:gravity="center"
+                android:text="@string/n4_feedback_incomplete"
+                android:textColor="@color/n4_text_primary"
+                android:textSize="@dimen/n4_text_feedback_label" />
+
+            <TextView
+                android:id="@+id/n4_feedback_submit"
+                style="@style/Widget.NetMirror4.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_marginTop="@dimen/n4_feedback_submit_margin_top"
+                android:text="@string/n4_feedback_submit" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

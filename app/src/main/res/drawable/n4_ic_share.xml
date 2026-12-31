@@ -1,0 +1,13 @@
+<!-- Share icon on the light pill. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M12,15V3M7.5,7L12,2.5L16.5,7M8,10H5V21H19V10H16"
+        android:strokeWidth="2.4"
+        android:strokeColor="@color/n4_icon_deep"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

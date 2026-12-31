@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Reusable "tracked show" artwork: neon frame + poster + caption card. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/n4_art_track_width"
+    android:layout_height="@dimen/n4_art_track_height">
+
+    <com.example.netmirror4.ui.common.N4NeonDashedView
+        android:layout_width="@dimen/n4_art_track_frame_width"
+        android:layout_height="@dimen/n4_art_track_frame_height"
+        android:layout_marginStart="@dimen/n4_art_track_frame_x" />
+
+    <ImageView
+        android:id="@+id/n4_art_poster"
+        style="@style/Widget.NetMirror4.PosterPlaceholder"
+        android:importantForAccessibility="no"
+        android:layout_width="@dimen/n4_art_track_poster_width"
+        android:layout_height="@dimen/n4_art_track_poster_height"
+        android:layout_marginStart="@dimen/n4_art_track_poster_x"
+        android:layout_marginTop="@dimen/n4_art_track_poster_y" />
+
+    <LinearLayout
+        android:layout_width="@dimen/n4_art_track_caption_width"
+        android:layout_height="@dimen/n4_art_track_caption_height"
+        android:layout_marginTop="@dimen/n4_art_track_caption_y"
+        android:background="@drawable/n4_bg_caption_card"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/n4_art_track_caption_padding"
+        android:paddingEnd="@dimen/n4_space_s">
+
+        <TextView
+            android:id="@+id/n4_art_caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/n4_poppins_semibold"
+            android:maxLines="1"
+            android:text="@string/n4_art_track_show"
+            android:textColor="@color/n4_text_caption"
+            android:textSize="@dimen/n4_text_caption" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/n4_poppins_medium"
+            android:maxLines="1"
+            android:text="@string/n4_art_track_status"
+            android:textColor="@color/n4_accent_orange"
+            android:textSize="@dimen/n4_text_caption" />
+    </LinearLayout>
+</RelativeLayout>

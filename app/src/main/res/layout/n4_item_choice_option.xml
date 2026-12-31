@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One stacked button in the notification choice dialog. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/n4_choice_button_height"
+    android:layout_marginTop="@dimen/n4_choice_button_gap"
+    android:background="@drawable/n4_bg_panel_button"
+    android:fontFamily="@font/n4_poppins_semibold"
+    android:gravity="center"
+    android:textColor="@color/n4_text_primary"
+    android:textSize="@dimen/n4_text_choice_button"
+    tools:text="Push Notifications Only" />

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    A titled horizontal row: posters, people, service cards or collections.
+    The adapter picks the layout manager and fine-tunes the spacing per row type.
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/n4_discover_section_gap"
+    android:paddingBottom="@dimen/n4_discover_section_bottom">
+
+    <TextView
+        android:id="@+id/n4_discover_row_view_all"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/n4_discover_row_title"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="@dimen/n4_screen_margin"
+        android:background="?attr/selectableItemBackground"
+        android:text="@string/n4_discover_view_all"
+        android:textAppearance="@style/TextAppearance.NetMirror4.ViewAll" />
+
+    <TextView
+        android:id="@+id/n4_discover_row_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="@dimen/n4_screen_margin"
+        android:layout_marginEnd="@dimen/n4_space_l"
+        android:layout_toStartOf="@id/n4_discover_row_view_all"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textAppearance="@style/TextAppearance.NetMirror4.RailTitle"
+        tools:text="Popular Movies" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/n4_discover_row_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/n4_discover_row_title"
+        android:layout_marginTop="@dimen/n4_discover_header_gap"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:paddingHorizontal="@dimen/n4_screen_margin" />
+</RelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notification choice box in Settings. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#22FFFFFF">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/n4_dropdown" />
+            <corners android:radius="@dimen/n4_dropdown_radius" />
+        </shape>
+    </item>
+</ripple>

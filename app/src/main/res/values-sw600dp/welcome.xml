@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="n4_welcome_margin">72dp</dimen>
+    <dimen name="n4_welcome_gap">18dp</dimen>
+    <dimen name="n4_welcome_button_height">60dp</dimen>
+    <dimen name="n4_welcome_icon">34dp</dimen>
+    <dimen name="n4_welcome_icon_box_size">68dp</dimen>
+    <dimen name="n4_welcome_card_padding">26dp</dimen>
+    <dimen name="n4_welcome_art_height">400dp</dimen>
+    <dimen name="n4_welcome_art_card_width">188dp</dimen>
+    <dimen name="n4_welcome_art_card_height">274dp</dimen>
+    <dimen name="n4_welcome_art_fan">110dp</dimen>
+    <dimen name="n4_welcome_art_icon_top">80dp</dimen>
+    <dimen name="n4_welcome_point_icon_box">52dp</dimen>
+    <dimen name="n4_welcome_idea_icon_box">120dp</dimen>
+    <dimen name="n4_welcome_logo">220dp</dimen>
+</resources>

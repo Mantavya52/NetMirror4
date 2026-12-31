@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base -->
+    <color name="n4_white">#FFFFFFFF</color>
+
+    <!-- App surfaces (the logo navy-indigo, in lighter steps) -->
+    <color name="n4_background">#05042F</color>
+    <color name="n4_surface">#17124D</color>
+    <color name="n4_surface_button">#17124D</color>
+    <color name="n4_surface_circle">#281F6B</color>
+
+    <!-- Brand accents (from the app logo: magenta, violet, orange, yellow, navy) -->
+    <color name="n4_accent">#E5127F</color>
+    <color name="n4_accent_orange">#FF7504</color>
+    <color name="n4_accent_light">#FF4FAE</color>
+    <color name="n4_free_badge_start">#CE0167</color>
+    <color name="n4_free_badge_end">#7001CB</color>
+    <!-- TMDB rating badge (TMDB light blue, navy text). -->
+    <color name="n4_rating_badge">#01B4E4</color>
+    <color name="n4_rating_badge_text">#0D253F</color>
+
+    <!-- Text -->
+    <color name="n4_text_primary">#FFFFFF</color>
+    <color name="n4_text_secondary">#ABA8CC</color>
+    <color name="n4_text_tertiary">#9491BA</color>
+    <color name="n4_text_on_accent">#FFFFFF</color>
+    <color name="n4_text_caption">#DAD8EE</color>
+
+    <!-- Placeholders and onboarding art -->
+    <color name="n4_poster_placeholder_top">#30287A</color>
+    <color name="n4_poster_placeholder_bottom">#17124D</color>
+    <color name="n4_caption_start">#F21C0F4D</color>
+    <color name="n4_caption_end">#D93C1273</color>
+
+    <!-- Discover (sampled from the reference screenshots) -->
+    <color name="n4_line">#30287A</color>
+    <color name="n4_text_soft">#E4E2F4</color>
+    <color name="n4_nav_inactive">#B8B5D6</color>
+    <color name="n4_card_button">#32297A</color>
+    <color name="n4_person_card">#251D63</color>
+    <color name="n4_showcase_card">#1A1454</color>
+    <color name="n4_poster_loading">#372E80</color>
+    <color name="n4_poster_info">#251D63</color>
+    <color name="n4_tv_badge">#E605042F</color>
+    <color name="n4_collection_shade">#26000000</color>
+    <color name="n4_avatar_start">#B0015A</color>
+    <color name="n4_avatar_end">#7001CB</color>
+
+    <!-- Neon artwork on the Search Party / Roulette cards -->
+    <color name="n4_neon_orange_glow">#FF7504</color>
+    <color name="n4_neon_orange_core">#FFE0A8</color>
+    <color name="n4_neon_pink_glow">#E5127F</color>
+    <color name="n4_neon_pink_core">#FFC2E1</color>
+    <color name="n4_neon_pink_fill">#FFD0E8</color>
+    <color name="n4_neon_pink_dot">#8E0A52</color>
+
+    <!-- Screens after Discover (sampled from the reference screenshots) -->
+    <color name="n4_panel">#211959</color>
+    <!-- Stacked choice buttons on the notification panel dialog. -->
+    <color name="n4_panel_button">#372D82</color>
+    <color name="n4_sheet">#110D40</color>
+    <color name="n4_sheet_divider">#30287A</color>
+    <color name="n4_sheet_text">#FFFFFF</color>
+    <color name="n4_sheet_text_secondary">#ABA8CC</color>
+    <color name="n4_dropdown">#291F6B</color>
+    <color name="n4_input_line">#CBC8E8</color>
+    <color name="n4_slider_inactive">#433889</color>
+    <color name="n4_tab_line">#281F6B</color>
+    <color name="n4_share_pill">#F1EFFA</color>
+    <color name="n4_share_pill_text">#05042F</color>
+    <color name="n4_switch_thumb_off">#BAB7D8</color>
+    <color name="n4_switch_track_off">#3B3180</color>
+    <color name="n4_switch_thumb_on">#E5127F</color>
+    <color name="n4_switch_track_on">#5A0F5C</color>
+    <color name="n4_party_start">#E0640A</color>
+    <color name="n4_party_center">#CE0167</color>
+    <color name="n4_party_end">#5601A3</color>
+    <color name="n4_translucent_button">#33FFFFFF</color>
+    <color name="n4_dislike">#E25A5A</color>
+    <!-- Behind the full-screen trailer, same as YouTube's own black bars. -->
+    <color name="n4_player_background">#000000</color>
+
+    <!-- App brand (sampled from the logo) -->
+    <color name="n4_brand_navy">#04043A</color>
+    <color name="n4_brand_navy_light">#1C0379</color>
+    <color name="n4_brand_violet_dark">#4E016E</color>
+    <color name="n4_brand_magenta">#E5127F</color>
+    <color name="n4_brand_orange">#FF7504</color>
+    <color name="n4_brand_yellow">#F7F300</color>
+    <!-- Solid yellow parts of the icons (the TV antenna). -->
+    <color name="n4_icon_yellow">#FFD21F</color>
+    <!-- Main buttons: the logo gradient, a little deeper so white text stays readable. -->
+    <color name="n4_brand_button_start">#CE0167</color>
+    <color name="n4_brand_button_end">#7001CB</color>
+    <color name="n4_brand_button_disabled">#452064</color>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Rate It": logo colours once rated. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/n4_ic_star_on" android:state_activated="true" />
+    <item android:drawable="@drawable/n4_ic_star_off" />
+</selector>

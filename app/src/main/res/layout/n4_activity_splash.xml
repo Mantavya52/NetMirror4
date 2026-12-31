@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Animated app logo. Sparks are drawn behind it.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:background="@drawable/n4_bg_splash"
+    tools:ignore="MergeRootFrame"
+    tools:context=".ui.splash.N4SplashActivity">
+
+    <com.example.netmirror4.ui.splash.N4SparksView
+        android:id="@+id/n4_splash_sparks"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no" />
+
+    <RelativeLayout
+        android:id="@+id/n4_splash_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="false">
+
+        <LinearLayout
+            android:id="@+id/n4_splash_brand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:clipChildren="false"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/n4_splash_logo"
+                android:layout_width="@dimen/n4_splash_logo_size"
+                android:layout_height="@dimen/n4_splash_logo_size"
+                android:clipChildren="false"
+                android:contentDescription="@string/n4_app_name">
+
+                <ImageView
+                    android:id="@+id/n4_splash_mark"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/n4_splash_mark" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/n4_splash_tagline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/n4_space_s"
+                android:text="@string/n4_splash_tagline"
+                android:textAppearance="@style/TextAppearance.NetMirror4.SplashTagline" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

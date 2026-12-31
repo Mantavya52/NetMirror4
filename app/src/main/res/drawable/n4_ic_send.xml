@@ -1,0 +1,14 @@
+<!-- "All Tracked TV": paper plane. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:autoMirrored="true"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/n4_icon_warm"
+        android:pathData="M21.8,2.2L2.2,10.2L10.2,13.8Z" />
+    <path
+        android:fillColor="@color/n4_icon_violet"
+        android:pathData="M21.8,2.2L10.2,13.8L13.8,21.8Z" />
+</vector>

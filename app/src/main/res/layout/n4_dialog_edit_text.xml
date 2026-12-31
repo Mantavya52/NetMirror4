@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-field edit dialog (Full Name, Email) with an error line under the field. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/n4_dialog_padding"
+    android:paddingTop="@dimen/n4_space_m"
+    android:paddingEnd="@dimen/n4_dialog_padding">
+
+    <EditText
+        android:id="@+id/n4_edit_field"
+        style="@style/Widget.NetMirror4.LineInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/n4_settings_full_name"
+        android:importantForAutofill="no"
+        android:inputType="text"
+        android:imeOptions="actionDone"
+        android:maxLength="80" />
+
+    <TextView
+        android:id="@+id/n4_edit_error"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/n4_space_xs"
+        android:textColor="@color/n4_dislike"
+        android:textSize="@dimen/n4_text_settings_body"
+        android:visibility="gone" />
+</LinearLayout>

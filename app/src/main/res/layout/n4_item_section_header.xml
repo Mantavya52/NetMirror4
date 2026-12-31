@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Section title ("Popular", "Free", ...) with an "+ Add All" action on the right. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/n4_section_header_padding_top"
+    android:paddingBottom="@dimen/n4_section_header_padding_bottom">
+
+    <TextView
+        android:id="@+id/n4_section_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@id/n4_section_add_all"
+        android:textAppearance="@style/TextAppearance.NetMirror4.SectionHeader"
+        tools:text="Popular" />
+
+    <TextView
+        android:id="@+id/n4_section_add_all"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@id/n4_section_title"
+        android:layout_alignParentEnd="true"
+        android:background="?attr/selectableItemBackground"
+        app:drawableStartCompat="@drawable/n4_ic_add_small"
+        android:drawablePadding="@dimen/n4_space_xl"
+        android:gravity="center_vertical"
+        android:text="@string/n4_select_services_add_all"
+        android:textAppearance="@style/TextAppearance.NetMirror4.Link" />
+</RelativeLayout>

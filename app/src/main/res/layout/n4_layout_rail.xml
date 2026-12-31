@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Titled horizontal row (posters or genre cards) used on the details and person screens. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/n4_discover_section_gap"
+    android:visibility="gone">
+
+    <TextView
+        android:id="@+id/n4_rail_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="@dimen/n4_screen_margin"
+        android:layout_marginEnd="@dimen/n4_screen_margin"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textAppearance="@style/TextAppearance.NetMirror4.RailTitle"
+        tools:text="People Also Watched" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/n4_rail_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/n4_rail_title"
+        android:layout_marginTop="@dimen/n4_discover_header_gap"
+        android:clipToPadding="false"
+        android:nestedScrollingEnabled="false"
+        android:overScrollMode="never"
+        android:paddingHorizontal="@dimen/n4_screen_margin"
+        android:scrollbars="none" />
+</RelativeLayout>

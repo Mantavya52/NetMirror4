@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tablets: larger type and touch targets for the screens after Discover. -->
+<resources>
+    <dimen name="n4_tab_bar_height">56dp</dimen>
+    <dimen name="n4_sort_option_height">56dp</dimen>
+
+    <dimen name="n4_action_circle">64dp</dimen>
+    <dimen name="n4_action_icon_padding">18dp</dimen>
+    <dimen name="n4_action_item_width">110dp</dimen>
+    <dimen name="n4_play_row_height">60dp</dimen>
+    <dimen name="n4_play_logo_width">80dp</dimen>
+    <dimen name="n4_play_logo_height">40dp</dimen>
+
+    <dimen name="n4_person_row_height">88dp</dimen>
+    <dimen name="n4_person_row_photo">54dp</dimen>
+    <dimen name="n4_person_photo_size">160dp</dimen>
+
+    <dimen name="n4_dropdown_width">140dp</dimen>
+    <dimen name="n4_dropdown_height">44dp</dimen>
+
+    <dimen name="n4_roulette_wheel_size">360dp</dimen>
+    <dimen name="n4_roulette_spin_margin_horizontal">200dp</dimen>
+    <dimen name="n4_swipe_card_width">300dp</dimen>
+    <dimen name="n4_swipe_button_size">80dp</dimen>
+    <dimen name="n4_text_swipe_button">34sp</dimen>
+    <dimen name="n4_roulette_result_poster_width">200dp</dimen>
+    <dimen name="n4_roulette_result_poster_height">300dp</dimen>
+</resources>

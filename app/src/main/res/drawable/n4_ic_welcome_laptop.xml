@@ -1,0 +1,19 @@
+<!-- Laptop. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/n4_icon_warm"
+        android:pathData="M4,4h16a2,2 0,0 1,2 2v11.5H2V6a2,2 0,0 1,2 -2z" />
+    <path
+        android:fillColor="@color/n4_icon_screen"
+        android:pathData="M4,6h16v9.5H4z" />
+    <path
+        android:fillColor="@color/n4_white"
+        android:pathData="M10.3,8.2v5.1l4.3,-2.55z" />
+    <path
+        android:fillColor="@color/n4_icon_violet"
+        android:pathData="M0,18h24v0.4a1.8,1.8 0,0 1,-1.8 1.8H1.8a1.8,1.8 0,0 1,-1.8 -1.8z" />
+</vector>

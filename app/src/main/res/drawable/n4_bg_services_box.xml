@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Box holding the selected-service badges on Discover -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/n4_surface_button" />
+    <corners android:radius="@dimen/n4_services_box_radius" />
+</shape>

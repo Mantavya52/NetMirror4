@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings switch: round thumb, taller than the track. Coloured by color/switch_thumb. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/n4_white" />
+    <size
+        android:width="@dimen/n4_switch_thumb_size"
+        android:height="@dimen/n4_switch_thumb_size" />
+</shape>

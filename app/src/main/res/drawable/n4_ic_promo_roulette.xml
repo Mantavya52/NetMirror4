@@ -1,0 +1,54 @@
+<!--
+    Neon roulette wheel on the "Still Looking?" card (placeholder for the brand art).
+    Yellow to magenta rings and spokes, pink hub, and a pink ball sitting on the middle ring.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="61dp"
+    android:height="61dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+
+    <!-- Rings + spokes: glow, then bright core -->
+    <path
+        android:pathData="M80,5a75,75 0,1 1,0 150a75,75 0,1 1,0 -150zM80,17.3a62.7,62.7 0,1 1,0 125.4a62.7,62.7 0,1 1,0 -125.4zM80,28.3a51.7,51.7 0,1 1,0 103.4a51.7,51.7 0,1 1,0 -103.4zM131.7,80H142.7M80,131.7V142.7M28.3,80H17.3M80,28.3V17.3M116.56,116.56L124.34,124.34M43.44,116.56L35.66,124.34M43.44,43.44L35.66,35.66M116.56,43.44L124.34,35.66"
+        android:strokeWidth="6.5"
+        android:strokeColor="@color/n4_icon_warm_wide" />
+    <path
+        android:pathData="M80,5a75,75 0,1 1,0 150a75,75 0,1 1,0 -150zM80,17.3a62.7,62.7 0,1 1,0 125.4a62.7,62.7 0,1 1,0 -125.4zM80,28.3a51.7,51.7 0,1 1,0 103.4a51.7,51.7 0,1 1,0 -103.4zM131.7,80H142.7M80,131.7V142.7M28.3,80H17.3M80,28.3V17.3M116.56,116.56L124.34,124.34M43.44,116.56L35.66,124.34M43.44,43.44L35.66,35.66M116.56,43.44L124.34,35.66"
+        android:strokeWidth="2.6"
+        android:strokeColor="@color/n4_neon_orange_core" />
+
+    <!-- Hub ring and arms -->
+    <path
+        android:pathData="M80,67.3a12.7,12.7 0,1 1,0 25.4a12.7,12.7 0,1 1,0 -25.4zM80,67.3V57.7M80,92.7V102.3M67.3,80H57.7M92.7,80H102.3"
+        android:strokeWidth="6"
+        android:strokeColor="@color/n4_neon_pink_glow" />
+    <path
+        android:pathData="M80,67.3a12.7,12.7 0,1 1,0 25.4a12.7,12.7 0,1 1,0 -25.4zM80,67.3V57.7M80,92.7V102.3M67.3,80H57.7M92.7,80H102.3"
+        android:strokeWidth="2.6"
+        android:strokeColor="@color/n4_neon_pink_core" />
+
+    <!-- Hub centre and the four knobs -->
+    <path
+        android:fillColor="@color/n4_neon_pink_fill"
+        android:pathData="M80,74a6,6 0,1 1,0 12a6,6 0,1 1,0 -12zM80,44.3a6.7,6.7 0,1 1,0 13.4a6.7,6.7 0,1 1,0 -13.4zM80,102.3a6.7,6.7 0,1 1,0 13.4a6.7,6.7 0,1 1,0 -13.4zM51,73.3a6.7,6.7 0,1 1,0 13.4a6.7,6.7 0,1 1,0 -13.4zM109,73.3a6.7,6.7 0,1 1,0 13.4a6.7,6.7 0,1 1,0 -13.4z"
+        android:strokeWidth="2.6"
+        android:strokeColor="@color/n4_neon_pink_glow" />
+    <path
+        android:fillColor="@color/n4_neon_pink_dot"
+        android:pathData="M80,49a2,2 0,1 1,0 4a2,2 0,1 1,0 -4zM80,107a2,2 0,1 1,0 4a2,2 0,1 1,0 -4zM51,78a2,2 0,1 1,0 4a2,2 0,1 1,0 -4zM109,78a2,2 0,1 1,0 4a2,2 0,1 1,0 -4z" />
+
+    <!-- Ball on the middle ring -->
+    <path
+        android:fillColor="@color/n4_neon_pink_fill"
+        android:pathData="M57.3,9.3a12.3,12.3 0,1 1,0 24.6a12.3,12.3 0,1 1,0 -24.6z"
+        android:strokeWidth="3"
+        android:strokeColor="@color/n4_neon_pink_glow" />
+    <path
+        android:pathData="M57.3,14.6a7,7 0,1 1,0 14a7,7 0,1 1,0 -14z"
+        android:strokeWidth="2.2"
+        android:strokeColor="@color/n4_neon_pink_glow" />
+    <path
+        android:fillColor="@color/n4_neon_pink_dot"
+        android:pathData="M55.6,17.6a2.4,2.4 0,1 1,0 4.8a2.4,2.4 0,1 1,0 -4.8z" />
+</vector>
